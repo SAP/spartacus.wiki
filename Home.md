@@ -1,4 +1,4 @@
-![Spartacus JavaScript Storefront](./spartacus-blue.png)
+![Spartacus JavaScript Storefront](assets/spartacus-blue.png)
 
 # What is Spartacus?
 

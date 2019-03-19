@@ -1,5 +1,3 @@
-# SEO Capabilities
-
 Search engine optimization (SEO) is an important element of the Spartacus storefront framework. The implementation of SEO in Spartacus is focused on the architecture, rather than on features, so that a solid foundation exists for adding a wide range of SEO capabilities.
 
 The SEO implementation in Spartacus includes the following:
@@ -38,7 +36,7 @@ Server-side rendering (SSR) is a technique that renders the JavaScript logic on 
 
 SSR is provided by Spartacus, and is planned to be a default deployment option in Commerce Cloud.
 
-For more information on SSR, see see [Server-Side Rendering Coding Guidelines](../contributing/coding-guidelines-ssr.md) and [Controlling Server Side Rendering](../../projects/storefrontlib/src/lib/occ/docs/cms-component-implementation.md#controlling-server-side-rendering).
+For more information on SSR, see see [Server-Side Rendering Coding Guidelines](coding-guidelines-ssr.md) and [Controlling Server Side Rendering](../../projects/storefrontlib/src/lib/occ/docs/cms-component-implementation.md#controlling-server-side-rendering).
 
 ## Html Tags
 
@@ -91,8 +89,8 @@ Each page on the storefront can contain a `description` tag. The description tag
 To share pages with social media, such as Facebook, Twitter, Pinterest, and so on, it is important to provide the correct image in the meta tags. The Open Graph standard from Facebook is widely adopted for this purpose. The following tag can be used to tell social media to use a specific image:
 
 ```html
- <meta name="og:image" value="https:storefont.com/myimage">
- ```
+<meta name="og:image" value="https:storefont.com/myimage" />
+```
 
 While it is possible to provide multiple images by replicating the tag with different values (for a gallery of images, for example), Spartacus only provides a solution for a single image. This is considered best practice for commerce storefronts.
 
@@ -102,19 +100,19 @@ You can implement the `PageImageResolver` to resolve a specific image for a spec
 
 You can use the `robots` meta tag to control whether or not a page is indexed. The following is an example:
 
-  ```html
- <meta name="robots" value="FOLLOW, NOINDEX">
- ```
+```html
+<meta name="robots" value="FOLLOW, NOINDEX" />
+```
 
 The following table lists the values that can be used to guide search engines:
 
- | Value    | Description                                                                              |
- | -------- | ---------------------------------------------------------------------------------------- |
- | INDEX    | Instructs the search engine to index the page                                            |
- | NOINDEX  | Instructs the search engine to **not** index the page                                    |
- | FOLLOW   | Instructs the search engine to follow the links on the page for further indexing         |
- | NOFOLLOW | Instructs the search engine to **not** follow the links on the page for further indexing |
+| Value    | Description                                                                              |
+| -------- | ---------------------------------------------------------------------------------------- |
+| INDEX    | Instructs the search engine to index the page                                            |
+| NOINDEX  | Instructs the search engine to **not** index the page                                    |
+| FOLLOW   | Instructs the search engine to follow the links on the page for further indexing         |
+| NOFOLLOW | Instructs the search engine to **not** follow the links on the page for further indexing |
 
 Spartacus provides a separate `PageRobotsResolver` interface that you can use to control the `robots` meta tag. The `PageMetaService` uses `FOLLOW, NOINDEX` whenever no value is provided by the `PageMeta`.
 
-The `CheckoutPageMetaResolver` demonstrates the usage of the  `PageRobotsResolver` and instructs search engines to not index the page nor follow any links on the page.
+The `CheckoutPageMetaResolver` demonstrates the usage of the `PageRobotsResolver` and instructs search engines to not index the page nor follow any links on the page.

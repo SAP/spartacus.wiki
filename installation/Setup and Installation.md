@@ -1,5 +1,3 @@
-# Setup and Installation
-
 The following instructions describe how to build a storefront application from published Spartacus libraries.
 
 To build the Spartacus project from source, see [Contributor Setup](contributorsetup.md).
@@ -20,7 +18,7 @@ Your Angular development environment should include the following:
 
 The Spartacus JavaScript Storefront uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator electronics storefront in particular.
 
-To install SAP Commerce Cloud, refer to the [installation instructions](back_end_installation) appropriate to your version.
+For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, refer to the [archive](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archive) for installation instructions appropriate to your version.
 
 Note: The latest release of SAP Commerce Cloud is recommended.
 
@@ -80,7 +78,7 @@ $ yarn add @spartacus/styles
 1. Open `mystore/src/app/app.module.ts` and add the following line:
 
    ```typescript
-   import { StorefrontModule } from '@spartacus/storefront';
+   import { StorefrontModule } from "@spartacus/storefront";
    ```
 
 2. Add the `StorefrontModule` to the import section of the `NgModule` decorator:
@@ -92,24 +90,20 @@ $ yarn add @spartacus/styles
 Your file should look like this:
 
 ```typescript
-import { BrowserModule } from '@angular/platform-browser';
-import { NgModule } from '@angular/core';
+import { BrowserModule } from "@angular/platform-browser";
+import { NgModule } from "@angular/core";
 
-import { AppRoutingModule } from './app-routing.module';
-import { AppComponent } from './app.component';
-import { StorefrontModule } from '@spartacus/storefront';
+import { AppRoutingModule } from "./app-routing.module";
+import { AppComponent } from "./app.component";
+import { StorefrontModule } from "@spartacus/storefront";
 
 @NgModule({
-  declarations: [
-    AppComponent
-  ],
-  imports: [
-    BrowserModule, AppRoutingModule, StorefrontModule
-  ],
+  declarations: [AppComponent],
+  imports: [BrowserModule, AppRoutingModule, StorefrontModule],
   providers: [],
   bootstrap: [AppComponent]
 })
-export class AppModule { }
+export class AppModule {}
 ```
 
 # Configuring the Storefront
@@ -139,11 +133,14 @@ To configure the storefront, use the `withConfig` method on the StorefrontModule
 You do not have to specify a config if you do not need to override its value. For example, if you only need to override the back end base URL, you can use the following config:
 
 ```typescript
-imports: [BrowserModule, StorefrontModule.withConfig({
-  server: {
-    baseUrl: 'https://my-custom-backend-url:8080',
-  }
-})]
+imports: [
+  BrowserModule,
+  StorefrontModule.withConfig({
+    server: {
+      baseUrl: "https://my-custom-backend-url:8080"
+    }
+  })
+];
 ```
 
 # Adding the Storefront Component

@@ -1,5 +1,3 @@
-# Contributor Setup
-
 To contribute to the Spartacus project, the first steps are to clone the Spartacus library sources, build, and then run the storefront from the library development workspace.
 
 This guide shows how to build and run both in development mode and in production mode.
@@ -19,7 +17,7 @@ Your Angular development environment should include the following:
 
 The Spartacus JavaScript Storefront uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator electronics storefront in particular.
 
-To install SAP Commerce Cloud, refer to the [installation instructions](back_end_installation) appropriate to your version.
+For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, refer to the [archive](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archive) for installation instructions appropriate to your version.
 
 Note: The latest release of SAP Commerce Cloud is recommended.
 
@@ -103,15 +101,15 @@ $ yarn start:prod
 
 1. Build the server-side rendering (SSR) version of the app (that is, the production build wrapped in the `express.js` server), as follows:
 
-    ```
-    $ yarn build:ssr
-    ```
+   ```
+   $ yarn build:ssr
+   ```
 
 2. Launch the SSR server as follows:
 
-    ```
-    $ yarn start:ssr
-    ```
+   ```
+   $ yarn start:ssr
+   ```
 
 The app will be served with the production build, without using the webpack dev server. As a result, PWA and the features related to service workers will be fully functional.
 

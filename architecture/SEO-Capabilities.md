@@ -36,7 +36,7 @@ Server-side rendering (SSR) is a technique that renders the JavaScript logic on 
 
 SSR is provided by Spartacus, and is planned to be a default deployment option in Commerce Cloud.
 
-For more information on SSR, see see [[coding guidelines ssr]] and [Controlling Server Side Rendering](../../projects/storefrontlib/src/lib/occ/docs/cms-component-implementation.md#controlling-server-side-rendering).
+For more information on SSR, see see [[Server-Side Rendering Coding Guidelines]] and [Controlling Server Side Rendering](../../projects/storefrontlib/src/lib/occ/docs/cms-component-implementation.md#controlling-server-side-rendering).
 
 ## Html Tags
 

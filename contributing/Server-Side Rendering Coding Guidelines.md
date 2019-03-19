@@ -1,5 +1,3 @@
-# Server-Side Rendering Coding Guidelines
-
 The following guidelines are highly recommended when working with server-side rendering (SSR).
 
 ## Working with Global Objects
@@ -24,7 +22,7 @@ constructor(element: ElementRef, renderer: Renderer2) {
 
 ## Using Transfer State Functionality
 
-We recommend using transfer state functionality. The application runs XHR requests on the server, and then again on the client-side (when the application bootstraps). 
+We recommend using transfer state functionality. The application runs XHR requests on the server, and then again on the client-side (when the application bootstraps).
 
 Use a cache that is transferred from the server to the client.
 

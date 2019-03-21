@@ -1,5 +1,3 @@
-# Spartacus Definition of Done
-
 This document describes the necessary steps to declare a feature or bug for Spartacus as "Done".
 
 To keep the Spartacus code readable and maintainable, please follow these rules, even if you find them violated somewhere. Note that this list is not complete.
@@ -82,11 +80,11 @@ yarn e2e
 
 Note: the objective of end-to-end tests is to make sure your feature works. For example, if you are implementing a simple login screen with two buttons (such as the `Login` and `Cancel` buttons), you could write the following tests:
 
-* Log in with valid credentials
+- Log in with valid credentials
 
-* Attempt to log in with invalid credentials
+- Attempt to log in with invalid credentials
 
-* Fill in the input fields, then click on the `Cancel` button.
+- Fill in the input fields, then click on the `Cancel` button.
 
 Note: E2E tests can currently only be run with SAP. We're working on exposing E2E tests to contributors.
 

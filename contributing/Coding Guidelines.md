@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 To keep the Spartacus code readable and maintainable, please follow our coding guidelines, even if you find them violated somewhere. If a file is consistently not following the guidelines, and adhering to the guidelines would make the code worse, then follow the local style.
 
 ## Overall Angular Guidelines
@@ -14,8 +12,7 @@ Certain guideline violations can be detected automatically by a tool called code
 $ ng lint
 ```
 
-
-The tool reports violations to the guidelines for the whole application.  If there are no errors, it will output the following:
+The tool reports violations to the guidelines for the whole application. If there are no errors, it will output the following:
 
 ```
 All files pass linting.
@@ -33,7 +30,7 @@ If you look at the end of the error message, there is a direct link to the style
 
 ### Coding Guidelines on the Pipeline
 
-The  `ng lint` command is part of the Definition of Done and is integrated into the pipeline. 
+The `ng lint` command is part of the Definition of Done and is integrated into the pipeline.
 
 New violations on the branch result in a non-green build, and no merges are allowed.
 
@@ -82,13 +79,13 @@ If you decide to write an end-to-end test based on user-flow, add the word `flow
 
 To know if your end-to-end test belongs to the `smoke` folder or the `regression` folder, ask yourself the following questions:
 
-* Is the functionality fragile?
+- Is the functionality fragile?
 
-    If yes, the test belongs in the `smoke` folder. A good example of fragile functionality is the product search.
+  If yes, the test belongs in the `smoke` folder. A good example of fragile functionality is the product search.
 
-* Is the user-flow critical?
+- Is the user-flow critical?
 
-    If yes, the test belongs in the `smoke` folder. A good example of a critical user-flow are the steps to complete the checkout.
+  If yes, the test belongs in the `smoke` folder. A good example of a critical user-flow are the steps to complete the checkout.
 
 If you answered "no" to these questions, then the test belongs in the `regression` folder.
 

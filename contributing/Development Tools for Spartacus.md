@@ -1,5 +1,3 @@
-# Development Tools for Spartacus
-
 The Spartacus team works with a number of development tools that are recommended if you are contributing to the Spartacus project.
 
 ## Code Editor
@@ -8,7 +6,7 @@ We recommend [Microsoft Visual Studio Code](https://code.visualstudio.com). It o
 
 ### Workspace Extensions
 
-We use a number of VS Code extensions for productivity and code compliance. When you open the source folder in VS Code, if you are missing any of the recommended extensions, VS Code prompts you to install them. 
+We use a number of VS Code extensions for productivity and code compliance. When you open the source folder in VS Code, if you are missing any of the recommended extensions, VS Code prompts you to install them.
 
 You can see the list of recommended extensions in `.vscode/extensions.json`.
 

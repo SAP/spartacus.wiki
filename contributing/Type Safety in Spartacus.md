@@ -1,5 +1,3 @@
-# Type Safety in Spartacus
-
 The entire Spartacus codebase has type safe methods, parameters, objects, and so on, with a few minor exceptions.
 
 Use type safety everywhere that you can, including in all pull requests.
@@ -46,6 +44,7 @@ const userToken = {
   access_token: 'xxx'
 } as UserToken;
 ```
+
 Another way to define the same object literal is the following:
 
 ```Typescript
@@ -77,7 +76,7 @@ For more information about advanced types in TypeSript, see the official [TypeSc
 
 ## Exceptions
 
-Sometimes it is acceptable not to use type safety. For example, there are functions that can legitimately deal with `any` type, such as interceptors. 
+Sometimes it is acceptable not to use type safety. For example, there are functions that can legitimately deal with `any` type, such as interceptors.
 
 The following is an example:
 

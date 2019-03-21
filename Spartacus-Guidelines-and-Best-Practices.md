@@ -1,4 +1,4 @@
-To help maintain a high degree of quality and consistency throughout the Spartacus project, we encourage all contributors to adhere to the following guidelines and best practices:
+To help maintain a high degree of quality and consistency throughout the Spartacus project, we encourage all contributors to follow our guidelines and best practices:
 
 - [[Coding Guidelines]]
 - [[Development Tools for Spartacus]]

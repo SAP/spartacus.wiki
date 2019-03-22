@@ -17,7 +17,7 @@ Your Angular development environment should include the following:
 
 The Spartacus JavaScript Storefront uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator electronics storefront in particular.
 
-For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, refer to the [archive](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archive) for installation instructions appropriate to your version.
+For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, refer to the [archived installation docs](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archived_installation_docs) for installation instructions appropriate to your version.
 
 Note: The latest release of SAP Commerce Cloud is recommended.
 

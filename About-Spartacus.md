@@ -16,7 +16,7 @@ Spartacus is on a journey to be fully compliant with the Progressive Web Applica
 
 Spartacus is open source. It will be continually developed by the SAP Commerce Cloud team, but we are very keen to welcome contributors and to foster an inclusive, active development community for Spartacus.
 
-See our [contributing documentation](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) for more information.
+See our [Contributing](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) documentation for more information.
 
 ## Technology
 
@@ -86,7 +86,7 @@ To get help from the Spartacus community:
 Team Spartacus welcomes feedback, ideas, requests, and especially code contributions.
 
 - Post comments to our Feedback chat in our [Slack](https://join.slack.com/t/spartacus-storefront/shared_invite/enQtNDM1OTI3OTMwNjU5LTRiNTFkMDJlZjRmYTBlY2QzZTM3YWNlYzJkYmEwZDY2MjM0MmIyYzdhYmQwZDMwZjg2YTAwOGFjNDBhZDYyNzE) channel.
-- Read the [Contributing document](CONTRIBUTING.md) and learn how to:
+- Read the [Contributing](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) documentation and learn how to:
   - Help others
   - Report an issue
   - Contribute code to Spartacus

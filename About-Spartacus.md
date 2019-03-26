@@ -16,7 +16,7 @@ Spartacus is on a journey to be fully compliant with the Progressive Web Applica
 
 Spartacus is open source. It will be continually developed by the SAP Commerce Cloud team, but we are very keen to welcome contributors and to foster an inclusive, active development community for Spartacus.
 
-See our [contributing documentation](CONTRIBUTING.md) for more information.
+See our [contributing documentation](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) for more information.
 
 ## Technology
 

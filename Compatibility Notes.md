@@ -1,3 +1,15 @@
+## March 27, 2019
+
+Libraries: spartacus/
+
+- core 0.1.0-alpha.2
+- storefront 0.1.0-alpha.2
+- styles 0.1.0-alpha.2
+
+### Reset Password
+
+The reset password feature requires you to run the 1905 version of SAP Commerce Cloud for you back end. A new, required API endpoint was created in 1905 for the reset password feature, and another required endpoint was updated in 1905 for the feature to work as intended.
+
 ## February 13, 2019
 
 Libraries: spartacus/

@@ -11,11 +11,11 @@ Run the `build.sh` script located in the root of the project. It will check most
 
 We use Visual Studio Code and require the use of the Prettier VS Code plugin.
 
-See [Recommend Angular Dev Tools](dev-tools.md).
+For more information, see [[Development Tools for Spartacus]].
 
 ## Code is Styled
 
-See [Spartacus Coding Guidelines](coding-guidelines).
+For more information, see [[Coding Guidelines]].
 
 ### Code Linting
 
@@ -25,7 +25,7 @@ Use the `TSLint` plugin in VS Code.
 yarn lint
 ```
 
-See [Recommend Angular Dev Tools](dev-tools.md).
+For more information, see [[Development Tools for Spartacus]].
 
 ### Code Styling with Prettier
 

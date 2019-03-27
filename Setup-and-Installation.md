@@ -1,6 +1,6 @@
 The following instructions describe how to build a storefront application from published Spartacus libraries.
 
-To build the Spartacus project from source, see [Contributor Setup](contributorsetup.md).
+To build the Spartacus project from source, see [[Contributor Setup]].
 
 # Prerequisites
 

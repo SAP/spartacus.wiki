@@ -16,7 +16,7 @@ Spartacus is on a journey to be fully compliant with the Progressive Web Applica
 
 Spartacus is open source. It will be continually developed by the SAP Commerce Cloud team, but we are very keen to welcome contributors and to foster an inclusive, active development community for Spartacus.
 
-See our [contributing documentation](CONTRIBUTING.md) for more information.
+See our [Contributing](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) documentation for more information.
 
 ## Technology
 
@@ -50,7 +50,7 @@ To get up and running with Spartacus, the simplest approach is to build the appl
 
 Spartacus currently can only be used with a SAP Commerce Cloud instance through Commerce APIs. In the future, you will be able to use Spartacus with a mock server.
 
-For complete setup instructions, see the [Setup and Installation](docs/setupandinstallation.md) guide.
+For complete setup instructions, see the [[Setup and Installation]] guide.
 
 ## Customizing and Extending Spartacus
 
@@ -64,7 +64,7 @@ The documentation for customizing and extending Spartacus is still under develop
 
 # Limitations
 
-Spartacus works with Release 1808 of SAP Commerce Cloud, with some limitations. See the [Setup and Installation](docs/setupandinstallation.md) guide for more information.
+Spartacus works with Release 1808 of SAP Commerce Cloud, with some limitations. See the [[Setup and Installation]] guide for more information.
 
 Spartacus is also being updated so that it works well with upcoming releases of SAP Commerce Cloud. This means that certain features of Spartacus may only work with unreleased future editions of SAP Commerce Cloud. This will be noted as we release new versions of Spartacus.
 
@@ -86,7 +86,7 @@ To get help from the Spartacus community:
 Team Spartacus welcomes feedback, ideas, requests, and especially code contributions.
 
 - Post comments to our Feedback chat in our [Slack](https://join.slack.com/t/spartacus-storefront/shared_invite/enQtNDM1OTI3OTMwNjU5LTRiNTFkMDJlZjRmYTBlY2QzZTM3YWNlYzJkYmEwZDY2MjM0MmIyYzdhYmQwZDMwZjg2YTAwOGFjNDBhZDYyNzE) channel.
-- Read the [Contributing document](CONTRIBUTING.md) and learn how to:
+- Read the [Contributing](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/CONTRIBUTING.md) documentation and learn how to:
   - Help others
   - Report an issue
   - Contribute code to Spartacus
@@ -109,4 +109,4 @@ As mentioned, some of the improvements will mean breaking changes. While we stri
 # License
 
 Copyright (c) 2018 SAP SE or an SAP affiliate company. All rights reserved.
-This file is licensed under the Apache Software License, v. 2 except as noted otherwise in the [LICENSE](LICENSE.txt) file.
+This file is licensed under the Apache Software License, v. 2 except as noted otherwise in the [LICENSE](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/LICENSE) file.

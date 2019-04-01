@@ -29,7 +29,7 @@ In the following procedure, we create a new Angular application with the name `m
 1. Generate a new Angular application using the Angular CLI, as follows:
 
    ```bash
-   $ ng new mystore --style=scss
+   $ ng new mystore --style=scss --skip-install
    ```
 
 2. When prompted if you would like add Angular routing, enter `y` for yes.
@@ -47,14 +47,16 @@ The dependencies in this procedure are required by the Spartacus storefront.
 
    ```json
    "@angular/pwa": "^0.12.0",
-   "@angular/service-worker": "~7.2.0",
+   "@angular/service-worker": "~7.2.11",
    "@ng-bootstrap/ng-bootstrap": "^4.0.1",
    "@ng-select/ng-select": "^2.13.2",
-   "@ngrx/effects": "~7.0.0",
-   "@ngrx/router-store": "~7.0.0",
-   "@ngrx/store": "~7.0.0",
-   "bootstrap": "^4.1.3",
-   "ngrx-store-localstorage": "^5.1.0",
+   "@ngrx/effects": "~7.2.0",
+   "@ngrx/router-store": "~7.2.0",
+   "@ngrx/store": "~7.2.0",
+   "bootstrap": "^4.2.1",
+   "i18next": "^15.0.6",
+   "i18next-xhr-backend": "^2.0.1",
+   "ngrx-store-localstorage": "^7.0.0",
    ```
 
 2. Install the dependencies. The following is an example using yarn:

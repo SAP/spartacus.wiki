@@ -55,6 +55,8 @@ The dependencies in this procedure are required by the Spartacus storefront.
    "@ngrx/store": "~7.0.0",
    "bootstrap": "^4.1.3",
    "ngrx-store-localstorage": "^5.1.0",
+   "i18next": "^15.0.6",
+   "i18next-xhr-backend": "^2.0.1",
    ```
 
 2. Install the dependencies. The following is an example using yarn:

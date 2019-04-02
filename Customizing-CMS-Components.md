@@ -58,7 +58,7 @@ The CMS data that is related to the component is provided as a service to the co
 
 Web components do not have access to the application DI system, regardless of whether they are built in Angular or not. They are isolated from the core application and can only interact with inputs and outputs. Therefore, they cannot access `CmsComponentData`, and would also suffer from not being able to reuse any of the services provided by Spartacus.
 
-A special effort was made to provide web components with both the component-related data, as well as a generic API to the core services of Spartacus. The input needed for this is `cxApi`.
+For these reasons, Spartacus provides web components with both the component-related data, as well as a generic API to the core services of Spartacus, with the `cxApi` input.
 
 ## Customizing Services
 

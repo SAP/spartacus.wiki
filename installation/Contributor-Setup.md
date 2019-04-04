@@ -29,8 +29,8 @@ The first step is to clone the Spartacus GitHub repository on your local system.
 
 Install the dependencies by running the following yarn command:
 
-```
-$ yarn install
+```bash
+yarn install
 ```
 
 # Building and Running in Development Mode
@@ -49,8 +49,8 @@ Carry out the following steps before you build and launch.
 
    ```typescript
    export const environment = {
-      production: false,
-      occBaseUrl: 'https://custom-backend-url'
+     production: false,
+     occBaseUrl: "https://custom-backend-url"
    };
    ```
 
@@ -59,7 +59,7 @@ Carry out the following steps before you build and launch.
 Lauch the storefront with the following command:
 
 ```bash
-$ yarn start
+yarn start
 ```
 
 This is the most convenient way for a developer to run the storefront. It allows for hot-reloading of the library code as the code changes.
@@ -73,7 +73,7 @@ Building in production mode has more retrictive rules about what kind of code is
 Contrary to development mode, in production mode you need to package and build a standalone storefront library. This is done with the following command:
 
 ```bash
-$ yarn build:core:lib
+yarn build:core:lib
 ```
 
 ## Configuring Your Back end URL
@@ -84,8 +84,8 @@ $ yarn build:core:lib
 
    ```typescript
    export const environment = {
-      production: false,
-      occBaseUrl: 'https://custom-backend-url'
+     production: false,
+     occBaseUrl: "https://custom-backend-url"
    };
    ```
 
@@ -94,7 +94,7 @@ $ yarn build:core:lib
 Launch the server with ng serve, as follows:
 
 ```bash
-$ yarn start:prod
+yarn start:prod
 ```
 
 ## Launching the Storefront with SSR (and PWA) Enabled
@@ -102,13 +102,13 @@ $ yarn start:prod
 1. Build the server-side rendering (SSR) version of the app (that is, the production build wrapped in the `express.js` server), as follows:
 
    ```bash
-   $ yarn build:ssr
+   yarn build:ssr
    ```
 
 2. Launch the SSR server as follows:
 
    ```bash
-   $ yarn start:ssr
+   yarn start:ssr
    ```
 
 The app will be served with the production build, without using the webpack dev server. As a result, PWA and the features related to service workers will be fully functional.
@@ -142,7 +142,7 @@ To configure the storefront, use the `withConfig` method on the StorefrontModule
 export class AppModule {}
 ```
 
-The occ backend `baseUrl` is pulled from the `environment.*.ts` file, but the rest of the properties in this example use the default values for the configs. You do not have to specify a config if you do not need to override the default value.
+The occ back end `baseUrl` is pulled from the `environment.*.ts` file, but the rest of the properties in this example use the default values for the configs. You do not have to specify a config if you do not need to override the default value.
 
 For example, if you only need to override the `baseUrl` and the `client_secret`, and want to use the default values for other properties, you can use the following config:
 
@@ -153,11 +153,11 @@ For example, if you only need to override the `baseUrl` and the `client_secret`,
     StorefrontModule.withConfig({
       backend: {
         occ: {
-          baseUrl: environment.occBaseUrl,
+          baseUrl: environment.occBaseUrl
         }
       },
       authentication: {
-        client_secret: 'secret'
+        client_secret: "secret"
       }
     }),
     ...devImports

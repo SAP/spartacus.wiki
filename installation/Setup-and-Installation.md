@@ -117,9 +117,11 @@ To configure the storefront, use the `withConfig` method on the StorefrontModule
 ```typescript
   imports: [
     BrowserModule, StorefrontModule.withConfig({
-      server: {
-        baseUrl: 'https://localhost:9002',
-        occPrefix: '/rest/v2/'
+      backend: {
+        occ: {
+          baseUrl: 'https://localhost:9002',
+          prefix: '/rest/v2/'
+        }
       },
       authentication: {
         client_id: 'mobile_android',
@@ -138,8 +140,10 @@ You do not have to specify a config if you do not need to override its value. Fo
 imports: [
   BrowserModule,
   StorefrontModule.withConfig({
-    server: {
-      baseUrl: "https://my-custom-backend-url:8080"
+    backend: {
+      occ: {
+        baseUrl: "https://my-custom-backend-url:8080"
+      }
     }
   })
 ];

@@ -37,7 +37,7 @@ $ yarn install
 
 The simplest way to build and run from the source code is to work in development mode.
 
-## Configuring Your Back End URL
+## Configuring Your Back End URL and Base Site
 
 Carry out the following steps before you build and launch.
 
@@ -93,7 +93,7 @@ Contrary to development mode, in production mode you need to package and build a
 $ yarn build:core:lib
 ```
 
-## Configuring Your Back End URL
+## Configuring Your Back End URL and Base Site
 
 1. Configure your back end URL in the `projects/storefrontapp/environments/environment.prod.ts` file.
 
@@ -104,6 +104,23 @@ $ yarn build:core:lib
       production: true,
       occBaseUrl: 'https://custom-backend-url'
    };
+   ```
+
+3. In your `app.module.ts` file, update the `values` and `defaultValue` of the `BASE_SITE` parameter to point to the base site(s) that you have configured in your back end.
+
+   The following is an example:
+
+   ```typescript
+   siteContext: {
+       urlEncodingParameters: ['BASE_SITE', 'LANGUAGE', 'CURRENCY'],
+       parameters: {
+         BASE_SITE: {
+           values: ['electronics-spa', 'apparel-de', 'apparel-uk'],
+           defaultValue: 'electronics-spa',
+           persistence: 'route',
+         },
+       },
+     },
    ```
 
 ## Launching the Storefront

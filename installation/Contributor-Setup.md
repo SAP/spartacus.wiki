@@ -6,7 +6,7 @@ This guide shows how to build and run both in development mode and in production
 
 Before carrying out the procedures below, please ensure the following front end and back end requirements are in place.
 
-## Front end Requirements
+## Front End Requirements
 
 Your Angular development environment should include the following:
 

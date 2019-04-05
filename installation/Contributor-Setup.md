@@ -76,7 +76,7 @@ Contrary to development mode, in production mode you need to package and build a
 $ yarn build:core:lib
 ```
 
-## Configuring Your Back end URL
+## Configuring Your Back End URL
 
 1. Configure your back end URL in the `projects/storefrontapp/environments/environment.prod.ts` file.
 

@@ -54,6 +54,23 @@ Carry out the following steps before you build and launch.
    };
    ```
 
+3. In your `app.module.ts` file, update the `values` and `defaultValue` of the `BASE_SITE` parameter to point to the base site(s) that you have configured in your back end.
+
+   The following is an example:
+
+   ```typescript
+   siteContext: {
+       urlEncodingParameters: ['BASE_SITE', 'LANGUAGE', 'CURRENCY'],
+       parameters: {
+         BASE_SITE: {
+           values: ['electronics-spa', 'apparel-de', 'apparel-uk'],
+           defaultValue: 'electronics-spa',
+           persistence: 'route',
+         },
+       },
+     },
+   ```
+
 ## Launching the Storefront
 
 Lauch the storefront with the following command:
@@ -84,7 +101,7 @@ $ yarn build:core:lib
 
    ```
    export const environment = {
-      production: false,
+      production: true,
       occBaseUrl: 'https://custom-backend-url'
    };
    ```

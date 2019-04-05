@@ -13,7 +13,7 @@ Your Angular development environment should include the following:
 - node.js >= 10.14.1
 - yarn >= 1.9.4
 
-## Back end Requirements
+## Back End Requirements
 
 The Spartacus JavaScript Storefront uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator electronics storefront in particular.
 
@@ -37,7 +37,7 @@ $ yarn install
 
 The simplest way to build and run from the source code is to work in development mode.
 
-## Configuring Your Back end URL
+## Configuring Your Back End URL
 
 Carry out the following steps before you build and launch.
 

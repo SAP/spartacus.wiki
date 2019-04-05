@@ -13,15 +13,17 @@ The corresponding `app.module.ts` file appears as follows:
 ```typescript
   imports: [
     BrowserModule, StorefrontModule.withConfig({
-      server: {
-        baseUrl: 'https://electronics.local:9002', // This value is overridden by the value from the meta tag.
-        occPrefix: '/rest/v2/'
+      backend: {
+        occ: {
+          baseUrl: 'https://electronics.local:9002', // This value is overridden by the value from the meta tag.
+          prefix: '/rest/v2/'
+        }
       }
     })
   ],
 ```
 
-**Note**: The value from the `meta` tag takes precedence over the value of the `server.baseUrl` from the `withConfig` method.
+**Note**: The value from the `meta` tag takes precedence over the value of the `backend.occ.baseUrl` from the `withConfig` method.
 
 **Note**: The `content` attribute of the `meta` tag is ignored in the following cases:
 

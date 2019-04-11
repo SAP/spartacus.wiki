@@ -29,14 +29,14 @@ In the following procedure, we create a new Angular application with the name `m
 1. Generate a new Angular application using the Angular CLI, as follows:
 
    ```bash
-   $ ng new mystore --style=scss
+   ng new mystore --style=scss
    ```
 
 2. When prompted if you would like add Angular routing, enter `y` for yes.
 
 3. Access the newly created directory:
    ```bash
-   $ cd mystore
+   cd mystore
    ```
 
 # Adding Peer Dependencies to the Storefront
@@ -70,9 +70,9 @@ The dependencies in this procedure are required by the Spartacus storefront.
 Add the Spartacus libraries to your storefront application. You can do so with yarn, as follows:
 
 ```bash
-$ yarn add @spartacus/core
-$ yarn add @spartacus/storefront
-$ yarn add @spartacus/styles
+yarn add @spartacus/core
+yarn add @spartacus/storefront
+yarn add @spartacus/styles
 ```
 
 # Importing the Storefront Module into Your Application
@@ -117,9 +117,11 @@ To configure the storefront, use the `withConfig` method on the StorefrontModule
 ```typescript
   imports: [
     BrowserModule, StorefrontModule.withConfig({
-      server: {
-        baseUrl: 'https://localhost:9002',
-        occPrefix: '/rest/v2/'
+      backend: {
+        occ: {
+          baseUrl: 'https://localhost:9002',
+          prefix: '/rest/v2/'
+        }
       },
       authentication: {
         client_id: 'mobile_android',
@@ -138,8 +140,10 @@ You do not have to specify a config if you do not need to override its value. Fo
 imports: [
   BrowserModule,
   StorefrontModule.withConfig({
-    server: {
-      baseUrl: "https://my-custom-backend-url:8080"
+    backend: {
+      occ: {
+        baseUrl: "https://my-custom-backend-url:8080"
+      }
     }
   })
 ];
@@ -182,7 +186,7 @@ This section describes how to validate your back end installation, and then star
 1. Start the application with the storefront enabled, as follows:
 
    ```bash
-   $ ng serve
+   ng serve
    ```
 
 2. When the app server is properly started, point your browser to http://localhost:4200, as instructed from the terminal output of `ng serve`.

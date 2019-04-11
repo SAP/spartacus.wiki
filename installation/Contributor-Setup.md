@@ -29,8 +29,8 @@ The first step is to clone the Spartacus GitHub repository on your local system.
 
 Install the dependencies by running the following yarn command:
 
-```
-$ yarn install
+```bash
+yarn install
 ```
 
 # Building and Running in Development Mode
@@ -47,10 +47,10 @@ Carry out the following steps before you build and launch.
 
 2. Add your back end base URL to the `occBaseUrl` property, as follows:
 
-   ```
+   ```typescript
    export const environment = {
-      production: false,
-      occBaseUrl: 'https://custom-backend-url'
+     production: false,
+     occBaseUrl: "https://custom-backend-url"
    };
    ```
 
@@ -75,8 +75,8 @@ Carry out the following steps before you build and launch.
 
 Lauch the storefront with the following command:
 
-```
-$ yarn start
+```bash
+yarn start
 ```
 
 This is the most convenient way for a developer to run the storefront. It allows for hot-reloading of the library code as the code changes.
@@ -89,8 +89,8 @@ Building in production mode has more retrictive rules about what kind of code is
 
 Contrary to development mode, in production mode you need to package and build a standalone storefront library. This is done with the following command:
 
-```
-$ yarn build:core:lib
+```bash
+yarn build:core:lib
 ```
 
 ## Configuring Your Back End URL and Base Site
@@ -99,10 +99,10 @@ $ yarn build:core:lib
 
 2. Add your back end base URL to the `occBaseUrl` property, as follows:
 
-   ```
+   ```typescript
    export const environment = {
-      production: true,
-      occBaseUrl: 'https://custom-backend-url'
+     production: true,
+     occBaseUrl: "https://custom-backend-url"
    };
    ```
 
@@ -127,22 +127,22 @@ $ yarn build:core:lib
 
 Launch the server with ng serve, as follows:
 
-```
-$ yarn start:prod
+```bash
+yarn start:prod
 ```
 
 ## Launching the Storefront with SSR (and PWA) Enabled
 
 1. Build the server-side rendering (SSR) version of the app (that is, the production build wrapped in the `express.js` server), as follows:
 
-   ```
-   $ yarn build:ssr
+   ```bash
+   yarn build:ssr
    ```
 
 2. Launch the SSR server as follows:
 
-   ```
-   $ yarn start:ssr
+   ```bash
+   yarn start:ssr
    ```
 
 The app will be served with the production build, without using the webpack dev server. As a result, PWA and the features related to service workers will be fully functional.
@@ -153,15 +153,17 @@ In both development mode and production mode, the Spartacus storefront has defau
 
 To configure the storefront, use the `withConfig` method on the StorefrontModule. The following is an example:
 
-```
+```typescript
 @NgModule({
   imports: [
     BrowserModule,
     StorefrontModule.withConfig({
-      server: {
-        baseUrl: environment.occBaseUrl,
-        occPrefix: '/rest/v2/'
-      },
+      backend: {
+        occ: {
+          baseUrl: environment.occBaseUrl,
+          prefix: '/rest/v2/'
+        }
+      }
       authentication: {
         client_id: 'mobile_android',
         client_secret: 'secret'
@@ -174,20 +176,22 @@ To configure the storefront, use the `withConfig` method on the StorefrontModule
 export class AppModule {}
 ```
 
-The server `baseUrl` is pulled from the `environment.*.ts` file, but the rest of the properties in this example use the default values for the configs. You do not have to specify a config if you do not need to override the default value.
+The occ back end `baseUrl` is pulled from the `environment.*.ts` file, but the rest of the properties in this example use the default values for the configs. You do not have to specify a config if you do not need to override the default value.
 
 For example, if you only need to override the `baseUrl` and the `client_secret`, and want to use the default values for other properties, you can use the following config:
 
-```
+```typescript
 @NgModule({
   imports: [
     BrowserModule,
     StorefrontModule.withConfig({
-      server: {
-        baseUrl: environment.occBaseUrl,
+      backend: {
+        occ: {
+          baseUrl: environment.occBaseUrl
+        }
       },
       authentication: {
-        client_secret: 'secret'
+        client_secret: "secret"
       }
     }),
     ...devImports

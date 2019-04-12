@@ -149,6 +149,23 @@ imports: [
 ];
 ```
 
+## Configuring Translations
+
+Spartacus includes predefined English translations of the texts that are used in components. Pass them into the configuration of the `StorefrontModule`, as shown in the following example:
+
+```typescript
+import { translations } from '@spartacus/storefront';
+/* ... */
+
+    StorefrontModule.withConfig({
+      /* ... */
+
+      i18n: {
+        resources: translations,
+      },
+    }
+```
+
 # Adding the Storefront Component
 
 This procedure adds the storefront component in the UI.

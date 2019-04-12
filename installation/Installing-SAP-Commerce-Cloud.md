@@ -19,3 +19,5 @@ Perform the following steps to set up your back end:
   For more information on importing ImpEx, see https://help.hybris.com/1811/hcd/2f095d195c0740aab4b0bbdf0f0a2d12.html.
 
 - Configure your OCC client, as described here: https://help.hybris.com/1811/hcd/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff
+
+- Configure the `corsfilter` settings, as described here: https://help.hybris.com/1811/hcd/8c91f3a486691014b085fb11c44412ff.html

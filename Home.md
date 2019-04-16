@@ -16,8 +16,8 @@ Spartacus is a lean, Angular-based JavaScript storefront for SAP Commerce Cloud.
 The following is an ever expanding suite of documentation that explains how to customize and extend Spartacus:
 
 - [[Customizing CMS Components]]
-- [[CSS Architecture [DRAFT]]]
-- [[ Data Binding [DRAFT]]]
+- [[CSS Architecture (DRAFT)]]
+- [[ Data Binding (DRAFT)]]
 - [[HTTP Error Handling]]
-- [[Page Layout [DRAFT]]]
+- [[Page Layout (DRAFT)]]
 - [[SEO Capabilities]]

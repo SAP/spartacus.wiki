@@ -17,7 +17,8 @@ The following is an ever expanding suite of documentation that explains how to c
 
 - [[Customizing CMS Components]]
 - [[CSS Architecture (DRAFT)]]
-- [[ Data Binding (DRAFT)]]
+- [[Data Binding (DRAFT)]]
+- [[Global Configuration in Spartacus (DRAFT)]]
 - [[HTTP Error Handling]]
 - [[Page Layout (DRAFT)]]
 - [[SEO Capabilities]]

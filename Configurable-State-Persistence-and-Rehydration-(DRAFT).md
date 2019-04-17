@@ -1,5 +1,3 @@
-# Configurable State Persistence and Rehydration
-
 ## Storage Synchronization
 
 You can configure state synchronization with session or local storage. The following is an example:

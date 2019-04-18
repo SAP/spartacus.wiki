@@ -1,6 +1,6 @@
 ## Storage Synchronization
 
-You can configure state synchronization with session storage or local storage. The following is an example:
+You can configure state synchronization to persist with session storage or local storage. The following example shows how to configure the synchronization of the "user token" and "clientToken" parts of the state:
 
 ```typescript
 ConfigModule.withConfig({
@@ -11,6 +11,8 @@ ConfigModule.withConfig({
   }
 });
 ```
+
+**Note**: Configuring state synchronization with session storage or local storage is not shown in this example.
 
 ## SSR Transfer State
 

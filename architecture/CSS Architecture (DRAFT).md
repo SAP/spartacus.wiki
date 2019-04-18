@@ -119,14 +119,15 @@ The `optional` flag ensures that code will not break during build whenever a spe
 
 Spartacus will generate the component by iterating over the configured component selectors.
 
-### Skip specific component styles
-While component styles are optional since they are pulled in from the style library, you might want to disable some standard component styles entirely. In order to allow for this scenario, the component selectors can be added to the `$skipComponentStyles` list. The following snippet demonstrates skipping two standard components from the style library:
+### Skipping Specific Component Styles
+
+Component styles are optional, because they are pulled in from the style library. However, you might want to disable some standard component styles entirely. To disable standard component styles, you can add the component selectors to the `$skipComponentStyles` list. The following is an example that demonstrates skipping two standard components from the style library:
 
 ```scss
 $skipComponentStyles: (cx-product-carousel, cx-searchbox);
 ```
 
-Skipping specific component styles might be beneficial if you need to create styles from scratch and do not want to override specific style rules coming from the spartacus style library. 
+Skipping specific component styles might be beneficial if you need to create styles from scratch and do not want to override specific style rules coming from the Spartacus style library.
 
 ## Page layout styles
 

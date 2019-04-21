@@ -161,7 +161,7 @@ import { translations } from '@spartacus/storefront';
       /* ... */
 
       i18n: {
-        resources: translations,
+        resources: translations
       },
     }
 ```

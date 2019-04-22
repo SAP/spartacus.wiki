@@ -12,7 +12,7 @@ ConfigModule.withConfig({
 });
 ```
 
-**Note**: Configuring state synchronization with session storage or local storage is not shown in this example.
+**Note**: In this code sample, there is no information about session storage or local storage.
 
 ## SSR Transfer State
 

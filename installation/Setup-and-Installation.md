@@ -158,11 +158,10 @@ import { translations } from '@spartacus/storefront';
 /* ... */
 
     StorefrontModule.withConfig({
-      /* ... */
-
+      /* ... */    ,
       i18n: {
-        resources: translations,
-      },
+        resources: translations
+      }
     }
 ```
 

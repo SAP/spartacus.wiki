@@ -121,4 +121,4 @@ Spartacus will generate the component by iterating over the configured component
 
 ## Page layout styles
 
-Global theming and component styles are most important to render components on the page, however the overall layout that orchestraters components on a page is another important style layer. This layer is detailed in the [page layout documentation](./page-layout.md).
+Global theming and component styles are most important to render components on the page, however the overall layout that orchestraters components on a page is another important style layer. This layer is detailed in the [[Page Layout (DRAFT)]] documentation.

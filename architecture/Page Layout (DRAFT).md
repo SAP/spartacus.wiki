@@ -2,7 +2,7 @@ Spartacus is based on a Single Page Application design pattern, but there are st
 
 ## Page Structure
 
-Pages in CMS are constructed with slots and components. A page contains slots, and slots contain components. To organize common slots and components, Spartacus supports page templates. A page template contains layout and components that can be used globally, such as headers and footers.
+Pages in CMS are constructed with slots and components. A page contains slots, and slots contain components. To organize common slots and components, Spartacus supports page templates. A page template contains layout and components that can be used globally, such as header and footer sections.
 
 The CMS provides the page structure, but it does not provide a clear layout definition. The page structure only provides an ordered list of components per slot, but the slots themselves do not have meta info on how they should be rendered in the layout. This is mainly intentional, so that the layout can change over time while the structure remains stable.
 

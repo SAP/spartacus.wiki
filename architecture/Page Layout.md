@@ -18,7 +18,7 @@ For each template or section, the slots can be configured in a specific order. T
 const defaultLayoutConfig: LayoutConfig = {
   header: {
     slots: [
-      'TopHeaderSlot', 
+      'TopHeaderSlot',
       'NavigationSlot'
     ]
   },
@@ -54,8 +54,15 @@ Adaptive design in the UI layer can lead to an improved experience for the end u
 ```typescript
 const defaultLayoutConfig: LayoutConfig = {
   header: {
-    slots: ["FirstSlot", "SecondSlot", "LastSlot"],
-    xs: ["LastSlot", "`FirstSlot`"]
+    slots: [
+      'FirstSlot',
+      'SecondSlot',
+      'LastSlot'
+      ],
+    xs: [
+      'LastSlot',
+      'FirstSlot'
+      ]
   }
 };
 ```

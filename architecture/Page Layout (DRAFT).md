@@ -17,13 +17,20 @@ For each template or section, the slots can be configured in a specific order. T
 ```typescript
 const defaultLayoutConfig: LayoutConfig = {
   header: {
-    slots: ["TopHeaderSlot", "NavigationSlot"]
+    slots: [
+      'TopHeaderSlot', 
+      'NavigationSlot'
+    ]
   },
   footer: {
-    slots: ["FooterSlot"]
+    slots: ['FooterSlot']
   },
   LandingPageTemplate: {
-    slots: []
+    slots: [
+      'Section1',
+      'Section2A',
+      'Section2B'
+    ]
   }
 };
 ```

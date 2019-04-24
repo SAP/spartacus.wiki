@@ -22,5 +22,5 @@ The following is an ever expanding suite of documentation that explains how to c
 - [[Data Binding (DRAFT)]]
 - [[Global Configuration in Spartacus (DRAFT)]]
 - [[HTTP Error Handling]]
-- [[Page Layout (DRAFT)]]
+- [[Page Layout]]
 - [[SEO Capabilities]]

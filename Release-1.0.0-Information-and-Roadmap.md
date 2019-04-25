@@ -2,7 +2,7 @@
 
 *aka the P.O.'s soapbox*
 
-*Last updated April 13, 2019 by Bill Marcotte, Senior Product Manager, Spartacus*
+*Last updated April 25, 2019 by Bill Marcotte, Senior Product Manager, Spartacus*
 
 This document describes what we expect to be included in the first release of Spartacus libraries and what is planned post-release.
 
@@ -16,14 +16,14 @@ If you have any questions, use the 'help' channel of our [Slack workspace](https
 
 
 
-### Release 1.0.0 - aiming for Q2 2019 / End of May
+### Release 1.0.0 - aiming for Q2 2019 / Mid-June
 
-As of this writing (mid-April 2019):
+As of this writing
 
 - Spartacus is currently in 'alpha' status - this means we are still adding features
-- We plan to go to 'beta' in early May, exact date to be determined; when we move to beta, it means that we are no longer adding features or making architectural changes that will cause upgrade issues
-- The first release (1.0.0) is planned towards end of May, around the same time as SAP Commerce Cloud 1905 is released to customers
-- To be able to use all functionality in Spartacus 1.0.0, release 1.0.0 requires SAP Commerce Cloud 1905; most of Spartacus can work with 1811 and previous releases, with no guarantees the farther back you go. Specifically, the following features require 1905:
+- We plan to go to 'beta' in late May, exact date to be determined, probably May 22; when we move to beta, it means that we are no longer adding features or making architectural changes that will cause upgrade issues
+- The first release (1.0) is planned towards mid-June, a few weeks after the scheduled release-to-customers of SAP Commerce Cloud 1905
+- To be able to use all functionality in Spartacus 1.0, SAP Commerce Cloud 1905 is required; most of Spartacus can work with 1811 and previous releases, with no guarantees the farther back you go. Specifically, the following features require 1905:
   - SmartEdit support
   - Any usage of  new CmsFlexComponents or SiteContextComponent (although you can use other components such as JspComponent)
   - Forgot password / reset
@@ -31,7 +31,7 @@ As of this writing (mid-April 2019):
 
 
 
-### High-level list of features to be included in 1.0.0
+### High-level list of features to be included in 1.0
 
 *Note: Items with a \* are planned but not yet complete and released, as of date of update of this document.*
 
@@ -52,7 +52,7 @@ Customer-facing storefront features:
 | Order History              | Displays list of orders and details for a specific order; orders are listed by consignment |
 | Address Management         | Displays list of saved shipping addresses; customers can add new shipping addresses, edit and delete shipping addresses, and make set a shipping address as the default |
 | Payment  Method Management | Displays list of saved payment methods; customers can delete payment methods, and make a payment method the default |
-| Account Settings           | Displays and allows customers to edit their name, email address, password\* and consent preferences\*; also allows the customer to request account closure\* |
+| Account Settings           | Displays and allows customers to edit their name, email address, password and consent preferences\*; also allows the customer to request account closure |
 | Storefinder                | Displays list of stores and allows customer to search for a store based on location |
 | Add to Home                | Allows the customer to add the storefront web app to their device Home or Launch screen, as if the storefront were a native app (search for "PWA Add to Home" for more information) |
 
@@ -64,17 +64,17 @@ Architectural and foundational features:
 | Upgradable libraries             | Semantic versioning used; recommendation is to use the libraries (don't fork the source code) |
 | Extendable architecture          | Replace existing components with custom components; add custom components before or after existing components; customize component-specific business logic; re-use public internal services |
 | Customizable Styling             | Global variables for ease of branding; precise selectors for fine-tuning styling; also useful for certain simple positioning changes |
-| Responsive Design                | Layouts display properly on devices of different sizes; ootb viewports include mobile, tablet, desktop, wide destop; configurable |
+| Responsive Design                | Layouts display properly on devices of different sizes; ootb viewports include mobile, tablet, desktop, wide desktop; configurable |
 | CMS                              | Driven almost completely by CMS provided by SAP Commerce backend; can be used for marketing content and also as placeholders for injecting functionality; can use third-party systems |
 | SmartEdit                        | SmartEdit supported; same functionality seen in Accelerator (requires SAP Commerce 1905) |
 | Routing                          | Allows configuration of all site URLs (e.g. /products/shoes); configurable in Spartacus application but also controlled by CMS routing configuration defined in the backend (thus editable by SmartEdit); includes default configurations so no customization necessary to get Spartacus working |
 | SSR                              | SSR (Server-Side Rendering) supported, where HTML page is rendered on the server instead of on the client; required to for SEO / search site indexing; also improves performance of first time-to-view |
 | SEO                              | Stateful URLs for every part of the storefront; search engine indexing supported by way of SSR; configurable routing; page meta resolvers including title, description, image (og:image), and robots |
 | Cache-first networking           | Caching of shell app                                         |
-| Localization                     | All texts localizable (texts that are part of the storefront code only; some texts come from backend CMS components) |
-| Customer behavior tracking       | Track user behavior for use with Context-Driven Services; require user consent before clickstream is tracked for the purpose of personalization (either anonymous or through registration preference) |
-| Cloud Platform Extension Factory | Connectivity supported*                                      |
-| Builds with CCv2                 | JavaScript appiclications such as Spartacus-based storefronts can be built alongisde SAP Commerce using Commerce Cloud v2 |
+| Localization                     | All texts localizable (texts that are part of the storefront code only; some texts come from backend CMS components, translated in backend) |
+| Customer behavior tracking       | Track user behavior for use with Context-Driven Services\*; require user consent before clickstream is tracked for the purpose of personalization (either anonymous or through registration preference) |
+| Cloud Platform Extension Factory | Connectivity supported\*                                      |
+| Builds with CCv2                 | JavaScript appiclications such as Spartacus-based storefronts can be built alongside SAP Commerce using Commerce Cloud v2 |
 
 
 
@@ -82,18 +82,18 @@ Architectural and foundational features:
 
 Spartacus is following semantic versioning (Major.Minor.Patch).
 
-- A new patch release (1.2.3 > 1.2.4 for example) means we made fixes or improvements but no new features.
+- A new patch release (1.2.3 > 1.2.4 for example) means we added fixes or small improvements but no new features.
 - A new minor release (1.2.4 > 1.3.0 for example)  means we added a new feature and possibly fixes and improvements.
 
-For both patch and minor releases, upgrading to the new libraries should not cause any problems with your storefront app. If anything, a new feature might have to be turned off because you don't wish to use it.
+For both patch and minor releases, upgrading to the new libraries should not cause any compatibility problems with your storefront app. If anything, a new feature might have to be turned off because you don't wish to use it. We hope you will upgrade frequently.
 
-- A new major release (1.3.0 > 2.0.0 for example) means that, besides adding new features and improvements, we made some changes that will likely cause compatibility issues. Your app likely needs updating when moving to a new major release. These effects will be documented.
+- A new major release (1.3.2 > 2.0.0 for example) means that, besides adding new features and improvements, we made changes that will likely cause compatibility issues. Your app likely needs updating when moving to a new major release. These effects, reasons, and benefits will be documented.
 
 We don't plan to introduce a new major release for at least six months (end of 2019) if not later. The release of Angular Ivy (after Angular 8) is one factor in our eventual decision to do so.
 
 
 
-### What's Coming after 1.0.0
+### What's Coming after 1.0
 
 We plan to release updates to the Spartacus libraries every 2 weeks.
 
@@ -110,7 +110,7 @@ End of Q2 2019:
 
 Q3 2019 and beyond:
 - Saved carts and wish lists
-- Accessibilty features
+- Accessibility features
 - Performance improvements through implementation of more cache-first networking
 - Rest of ASM functionality
 - B2B features such as My Company, approvals, scheduled replenishment

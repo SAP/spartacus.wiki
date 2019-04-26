@@ -111,7 +111,7 @@ While the placeholder selector can be savely imported, it will only affect the f
 
 ```scss
 cx-link {
-  @extends %cx-link !optional;
+  @extend %cx-link !optional;
 }
 ```
 

@@ -12,12 +12,12 @@ Perform the following steps to set up your back end:
 
   3.  Add this [build.gradle](https://github.com/SAP/cloud-commerce-spartacus-storefront/blob/develop/docs/archived_installation_docs/back_end_installation/1811/build.gradle) file to your `b2c_for_spartacus` recipe folder.
 
-  4.  Follow the instructions in https://help.hybris.com/1811/hcd/8c46c266866910149666a0fe4caeee4e.html to install, initialize and start a new instance of SAP Commerce 1811, using `b2c_for_spartacus` as the recipe name.
+  4.  Follow the instructions in https://help.sap.com/viewer/a74589c3a81a4a95bf51d87258c0ab15/1811/en-US/8c46c266866910149666a0fe4caeee4e.html to install, initialize and start a new instance of SAP Commerce 1811, using `b2c_for_spartacus` as the recipe name.
 
 - Import `spartacus_sample_data.impex`, which you can download here: https://help.hybris.com/1808/api/spartacus/spartacus_sample_data.impex
 
-  For more information on importing ImpEx, see https://help.hybris.com/latest/hcd/2f095d195c0740aab4b0bbdf0f0a2d12.html.
+  For more information on importing ImpEx, see https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/1811/en-US/2f095d195c0740aab4b0bbdf0f0a2d12.html.
 
-- Configure your OCC client, as described here: https://help.hybris.com/latest/hcd/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff
+- Configure your OCC client, as described here: https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/1811/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff
 
-- Configure the `corsfilter` settings, as described here: https://help.hybris.com/latest/hcd/8c91f3a486691014b085fb11c44412ff.html
+- Configure the `corsfilter` settings, as described here: https://help.sap.com/viewer/9d346683b0084da2938be8a285c0c27a/1811/en-US/8c91f3a486691014b085fb11c44412ff.html

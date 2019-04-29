@@ -14,7 +14,7 @@ Perform the following steps to set up your back end:
 
   4.  Follow the instructions in https://help.sap.com/viewer/a74589c3a81a4a95bf51d87258c0ab15/latest/en-US/8c46c266866910149666a0fe4caeee4e.html to install, initialize and start a new instance of SAP Commerce 1811, using `b2c_for_spartacus` as the recipe name.
 
-- Import `spartacus_sample_data.impex`, which you can download here: https://help.hybris.com/1808/api/spartacus/spartacus_sample_data.impex
+- Import `spartacus_sample_data.impex`, which you can download here: https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archived_installation_docs/impex_sample_data
 
   For more information on importing ImpEx, see https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/latest/en-US/2f095d195c0740aab4b0bbdf0f0a2d12.html.
 

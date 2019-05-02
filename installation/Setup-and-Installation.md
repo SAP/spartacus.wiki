@@ -1,49 +1,59 @@
-The following instructions describe how to build a storefront application from published Spartacus libraries.
+The following instructions describe how to build a storefront application using  published Spartacus libraries.
 
 To build the Spartacus project from source, see [[Contributor Setup]].
+
+
 
 # Prerequisites
 
 Before carrying out the procedures below, please ensure the following front end and back end requirements are in place.
 
-## Front End Requirements
+#### Front End Requirements
 
 Your Angular development environment should include the following:
 
-- Angular cli v7.2.1
-- node.js >= 10.14.1
-- yarn >= 1.9.4
+- [Angular CLI](https://angular.io/): v7.3.7 or later, < v8.0.0
+- node.js: v10 or later, < v12
+- yarn: v1.15 or later
 
-## Back End Requirements
+#### Back End Requirements
 
-The Spartacus JavaScript Storefront uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator electronics storefront in particular.
+Spartacus uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator Electronics storefront in particular.
+
+Release 1905 recommended, but it will work with 1811 and 1808, with reduced functionality.
 
 For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, see [Working with Older Versions of SAP Commerce Cloud](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archived_installation_docs) for installation instructions appropriate to your version.
 
-Note: The latest release of SAP Commerce Cloud is recommended.
 
-# Creating a New Angular Application
+
+# Creating a New Angular App
 
 In the following procedure, we create a new Angular application with the name `mystore`.
 
-1. Generate a new Angular application using the Angular CLI, as follows:
+1. Open a terminal or command prompt window at the location of your choice.
+
+2. Generate a new Angular application using the Angular CLI, as follows:
 
    ```bash
    ng new mystore --style=scss
    ```
 
-2. When prompted if you would like add Angular routing, enter `y` for yes.
+3. When prompted if you would like add Angular routing, enter `y` for yes.
 
-3. Access the newly created directory:
+4. The folder `mystore` and the new app are created. Access the newly created folder with the following command:
    ```bash
    cd mystore
    ```
+
+
 
 # Adding Peer Dependencies to the Storefront
 
 The dependencies in this procedure are required by the Spartacus storefront.
 
-1. Add the following dependencies to the `dependencies` section of `mystore/package.json`:
+1. Open `mystore/package.json` using a text editor.
+
+2. Add the following dependencies to the `dependencies` section of `package.json`:
 
    ```json
    "@angular/pwa": "^0.12.0",
@@ -57,165 +67,199 @@ The dependencies in this procedure are required by the Spartacus storefront.
    "ngrx-store-localstorage": "^5.1.0",
    "i18next": "^15.0.6",
    "i18next-xhr-backend": "^2.0.1",
+   
+   "@spartacus/core": "~0.1.0-alpha.1",
+   "@spartacus/storefront": "~0.1.0-alpha.1",
+   "@spartacus/styles": "~0.1.0-alpha.1",
    ```
 
-2. Install the dependencies. The following is an example using yarn:
+3. From the terminal window, within `mystore`, install the dependencies by running the following command:
 
    ```bash
    yarn install
    ```
 
-# Adding the Storefront Dependencies
+Note: If Spartacus libraries are in beta, change "alpha" to "beta". The ~ instructs yarn to use the latest minor (x.y) version, whereas the ^ instructs yarn to use the latest patch version (x.y.z). However because Spartacus libraries have "-alpha.1", yarn will only install the latest alpha releases (it won't automatically use beta versions).
 
-Add the Spartacus libraries to your storefront application. You can do so with yarn, as follows:
 
-```bash
-yarn add @spartacus/core
-yarn add @spartacus/storefront
-yarn add @spartacus/styles
-```
 
-# Importing the Storefront Module into Your Application
+# Adding Import Declarations and Storefront Configuration Settings
 
-1. Open `mystore/src/app/app.module.ts` and add the following line:
+In order to use Spartacus, your new Angular app needs to import Spartacus libraries.
+
+1. Open `mystore/src/app/app.module.ts` using a text editor.
+
+2. Add the following lines to the top of the file, below existing import statements.
 
    ```typescript
    import { StorefrontModule } from "@spartacus/storefront";
+   import { ConfigModule } from '@spartacus/core';
+   import { translations } from '@spartacus/storefront';
+   import { defaultCmsContentConfig } from '@spartacus/storefront';
    ```
 
-2. Add the `StorefrontModule` to the import section of the `NgModule` decorator:
+3. Add the following lines to the `NgModule/imports` section, below existing `BrowserModule` and `AppRoutingModule` statements, but before the last `],` (closing square bracket):
+  
+ ```typescript
+   StorefrontModule.withConfig({
+       backend: {
+         occ: {
+           baseUrl: 'https://localhost:9002',
+           prefix: '/rest/v2/'
+         }
+       },
+       authentication: {
+         client_id: 'mobile_android',
+         client_secret: 'secret'
+       },
+       site: {
+         baseSite: 'electronics'
+       },
+       i18n: {
+         resources: translations
+       }
+     }),
+     ConfigModule.withConfigFactory(defaultCmsContentConfig)
+ ```
+   Don't forget to add a comma to the module entry before `StorefrontModule`.
+
+4. Save the file. The final version of  `mystore/src/app/app.module.ts` should look like this:
 
    ```typescript
-   imports: [BrowserModule, AppRoutingModule, StorefrontModule],
+   import { BrowserModule } from '@angular/platform-browser';
+   import { NgModule } from '@angular/core';
+   
+   import { AppRoutingModule } from './app-routing.module';
+   import { AppComponent } from './app.component';
+   
+   import { StorefrontModule } from "@spartacus/storefront";
+   import { translations } from '@spartacus/storefront';
+   import { defaultCmsContentConfig } from '@spartacus/storefront';
+   import { ConfigModule } from '@spartacus/core';
+   
+   @NgModule({
+     declarations: [
+       AppComponent
+     ],
+     imports: [
+       BrowserModule,
+       AppRoutingModule,
+       StorefrontModule.withConfig({
+           backend: {
+             occ: {
+               baseUrl: 'https://localhost:9002',
+               prefix: '/rest/v2/'
+             }
+           },
+           authentication: {
+             client_id: 'mobile_android',
+             client_secret: 'secret'
+           },
+           site: {
+             baseSite: 'electronics'
+           },
+           i18n: {
+             resources: translations
+           }
+         }),
+         ConfigModule.withConfigFactory(defaultCmsContentConfig)
+       ],
+     providers: [],
+     bootstrap: [AppComponent],
+   })
+   export class AppModule { }
    ```
 
-Your file should look like this:
 
-```typescript
-import { BrowserModule } from "@angular/platform-browser";
-import { NgModule } from "@angular/core";
 
-import { AppRoutingModule } from "./app-routing.module";
-import { AppComponent } from "./app.component";
-import { StorefrontModule } from "@spartacus/storefront";
+#### About the Import Statements
 
-@NgModule({
-  declarations: [AppComponent],
-  imports: [BrowserModule, AppRoutingModule, StorefrontModule],
-  providers: [],
-  bootstrap: [AppComponent]
-})
-export class AppModule {}
-```
+The import statements import either modules or default data needed by Spartacus.
 
-# Configuring the Storefront
+#### About the StorefrontModule Settings
 
-The Spartacus storefront has default values for all of its configurations. However, you may need to override these values. An example use case would be so that your storefront can communicate with your SAP Commerce back end.
+These settings are described in more detail in the Spartacus documentation. Here is a brief summary:
 
-To configure the storefront, use the `withConfig` method on the StorefrontModule. The following is an example that uses the default values for the configs with the Electronics storefront served locally:
+- `backend.occ` (`baseUrl`, `prefix`): When combined, forms the basis for all OCC REST API calls to your SAP Commerce Cloud server. Your server is properly configured if you can display the Open API documentation (https://localhost:9002/rest/v2/swagger-ui.html). The value of https://localhost:9002 is valid if you installed SAP Commerce Cloud on a local machine. The value of `rest/v2` is the default OCC REST API path. Change these values depending on your server URL and prefix configuration.
+- `authentication` (`client_id`, `client_secret`): Defines the ID and password to use when communicating with SAP Commerce Cloud using OCC REST API calls. The values `mobile_android` and `secret` correspond to examples in this [help document](https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/1811/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html?q=Configuring%20OAuth%20Clients). Change the ID and secret to the settings for your server.
+- `site` (`baseSite`): The CMS name of the backend storefront as it appears in Backoffice > WCMS > Website. This example uses the Electronics sample storefront included with SAP Commerce Cloud. Change this value based on the CMS sites installed in your server.
+- `i18n` (`resources`): Configures Spartacus to use default translation data provided with Spartacus.
 
-```typescript
-  imports: [
-    BrowserModule, StorefrontModule.withConfig({
-      backend: {
-        occ: {
-          baseUrl: 'https://localhost:9002',
-          prefix: '/rest/v2/'
-        }
-      },
-      authentication: {
-        client_id: 'mobile_android',
-        client_secret: 'secret'
-      },
-      site: {
-        baseSite: 'electronics'
-      }
-    })
-  ],
-```
+#### About the ConfigModule Statement
 
-You do not have to specify a config if you do not need to override its value. For example, if you only need to override the back end base URL, you can use the following config:
+- `ConfigModule.withConfigFactory(defaultCmsContentConfig)`: Configures Spartacus to use default CMS (content) data provided with Spartacus.
 
-```typescript
-imports: [
-  BrowserModule,
-  StorefrontModule.withConfig({
-    backend: {
-      occ: {
-        baseUrl: "https://my-custom-backend-url:8080"
-      }
-    }
-  })
-];
-```
 
-## Configuring Translations
 
-Spartacus includes predefined English translations of the texts that are used in components. Pass them into the configuration of the `StorefrontModule`, as shown in the following example:
+# Adding the Storefront to app.component.html
 
-```typescript
-import { translations } from '@spartacus/storefront';
-/* ... */
+This procedure adds the storefront component `cx-storefront` to `app.component.html`. Doing will display your storefront app in your browser.
 
-    StorefrontModule.withConfig({
-      /* ... */    ,
-      i18n: {
-        resources: translations
-      }
-    }
-```
+1. Open `mystore/src/app/app.component.html` with a text editor.
 
-# Adding the Storefront Component
-
-This procedure adds the storefront component in the UI.
-
-1. Open `mystore/src/app/app.component.html` and replace the entire contents of the file with the following line:
+2. Replace the entire contents of the file with the following line:
 
    ```html
    <cx-storefront>Loading...</cx-storefront>
    ```
 
-2. Import the styles from the `@spartacus/styles` library by opening `mystore/src/styles.scss` and adding the following line:
+
+
+# Adding Default Styling
+
+This procedure adds the default Spartacus styling to your storefront. Without it, your storefront app will not display properly.
+
+1. Open `mystore/src/styles.scss` with a text editor.
+
+2. Add the following line:
 
    ```scss
    @import "~@spartacus/styles/index";
    ```
+   
+   
 
 # Building and Starting
 
 This section describes how to validate your back end installation, and then start the application with the storefront enabled.
 
-## Validating the Back end
 
-1. Use a web browser (Chrome is highly recommended) to access the CMS OCC endpoint of your back end.
+
+#### Validating the SAP Commerce Cloud Backend
+
+1. Use a web browser (Chrome is highly recommended) to access the OCC endpoint of your backend.
 
    The default is available at: `{server-base-url}/rest/v2/electronics/cms/pages`.
 
-   For example, with a back end instance running from `https://localhost:9002`, you would access: https://localhost:9002/rest/v2/electronics/cms/pages.
+   For example, with a back end instance running from `https://localhost:9002`, you would access:
+   https://localhost:9002/rest/v2/electronics/cms/pages
 
-2. Accept the security exception in your browser if you are running a development instance with a self-signed HTTPS certificate.
+2. Accept the security exception in your browser, if you are running a development instance with a self-signed HTTPS certificate.
 
    When the request works, you see an XML response in your browser.
+   
+   
 
-## Starting the Storefront Application
+#### Starting the Storefront Application
 
-1. Start the application with the storefront enabled, as follows:
-
+- To start your Spartacus storefront, enter the following command from `mystore` in your terminal window:
    ```bash
-   ng serve
+   yarn start
    ```
 
-2. When the app server is properly started, point your browser to http://localhost:4200, as instructed from the terminal output of `ng serve`.
+   When the app server is properly started, point your browser to http://localhost:4200.
 
-# Known Issues
+- To start your Spartacus storefront securely, enter the following command:
+   ```bash
+   yarn start --ssl
+   ```
+   and then point your browser to  https://localhost:4200.
+   
+   
 
-The following are known issues with the current release of Spartacus JavaScript Storefront:
+# Changing the Logo
 
-- Certain AddOns may cause the Spartacus storefront to not work properly.
-
-- Spartacus relies on the `cmsoccaddon` for CMS information. However, this extension is currently not fully compatible with SmartEdit. As a result, the categories may not appear in Spartacus. To avoid this problem, remove the SmartEdit CMS web services and personalization extensions.
-
-- You may notice that the logo is very small. This can be fixed as follows:
+If you are using the Electronics sample store that is included with SAP Commerce Cloud, you may notice that the logo is small and hard to see. This is because the logo was designed for Accelerator templates. The logo comes from the server and can be updated.
 
   1.  Log in to SAP Commerce Backoffice.
 

@@ -55,7 +55,7 @@ Users care less about the error than they do about what went wrong. While it is 
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Your email could not be sent   | Mail not sent. No internet connection.                    |
+| The email could not be sent.   | Mail not sent. No internet connection.                    |
 
 
 ## Do Not Blame the User

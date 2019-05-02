@@ -21,7 +21,7 @@ Banners should be as short and clear as possible.
 | Version | Theme                     |
 | ------- | ------------------------- |                                                                                                    
 | 1.0.0   | sparta                    |
-| ------- | ------------------------- |
+|
 | 1.0.1   | sparta                    |
 |
 | 1.1.0   | sparta, coconut-beta-1    |

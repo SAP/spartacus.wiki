@@ -46,7 +46,7 @@ Notification banners should not mention things that are already obvious to the u
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-|  That password is already taken.   | Select a size before adding to cart.                    |
+|  Product not added to cart. Try again. / Password is already taken. Try another one.   | Select a size before adding to cart.                    |
 
 
 ## Do Not be Ambiguous

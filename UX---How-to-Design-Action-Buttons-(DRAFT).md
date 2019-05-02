@@ -51,6 +51,6 @@ Some action buttons may be paired with icons within the button itself to emphasi
 
 **Common Uses**
 
-![primary action examples](assets/ux/action_how/shipping_label_button.png)
+![primary action examples](assets/ux/action_how/icon_driven_action_button_examples.png)
 
 

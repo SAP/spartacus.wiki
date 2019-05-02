@@ -27,4 +27,6 @@ In the most serious cases, this button style signals to the user that this is th
 
 ## Icon Driven Action Button
 
+![shipping label button](assets/ux/action_how/shipping_label_button.png)
+
 Some action buttons may be paired with icons within the button itself to emphasize that the action may lead to external locations such as user hard drives (in the case of downloads) or printers. The icon is used to draw attention to the user that this action (although primary) may not lead directly to another page. In a normal storefront context, icons are not commonly used.

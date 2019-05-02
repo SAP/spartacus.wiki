@@ -22,4 +22,3 @@ Banners should be as short and clear as possible.
 | ------- | ------------------------- |                                                                                                    
 | 1.0.0   | sparta                    |
 |
-| 1.0.1   | sparta                    |

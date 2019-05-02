@@ -60,10 +60,10 @@ Users care less about the error than they do about what went wrong. While it is 
 
 ## Do Not Blame the User
 
-In an effort to never appear to blame the user, it is best to never attribute (via pronouns) an error or a success to users.
+In an effort to never appear to blame the user, it is best to NEVER attribute (via pronouns) an error or a success to users.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Your new password was updated successfully   | There is a connection problem on our side. Try again later.                    |
-| Your search found nothing   | There is a connection problem on our side. Try again later.                    |
-| You must fill in these fields   | There is a connection problem on our side. Try again later.                    |
+| **Your** new password was updated successfully   | New password updated successfully                    |
+| Your search found nothing   | The search term yielded no results                    |
+| You must fill in these fields   | These fields are mandatory                    |

@@ -20,6 +20,8 @@ This button is most often placed directly below the primary action button.
 
 ## Reverse Action Buttons
 
+![cancel button](assets/ux/action_how/cancel_button.png)
+
 This reverse action button is reserved exclusively for actions that take the user backwards. 
 In the most serious cases, this button style signals to the user that this is the path to 'flee' from situations which they may find uncomfortable or confusing. In less serious cases, it is simply used to indicate the backwards direction in a series of steps (a wizard) or a flow.
 

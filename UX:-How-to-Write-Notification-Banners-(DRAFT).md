@@ -18,6 +18,6 @@ When writing the text message for notification banners, these rules should alway
 
 Banners should be as short and clear as possible.
 
-| Version | Theme                     |
+| DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| 1.0.0   | sparta                    |
+| The email address you entered is already being used by another account. Please try again.   | That email is already taken.                    |

@@ -64,4 +64,5 @@ In an effort to never appear to blame the user, it is best to never attribute (v
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Your new password was updated successfully / Your search found nothing / You must fill in these fields   | There is a connection problem on our side. Try again later.                    |
+| Your new password was updated successfully   | There is a connection problem on our side. Try again later.                    |
+| Your new password was updated successfully   | There is a connection problem on our side. Try again later.                    |

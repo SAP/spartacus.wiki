@@ -42,11 +42,11 @@ There are differences between interacting with people vs. computers. While it is
 
 ## Do Not State the Obvious
 
-Notification banners should not mention things that are already obvious to the user. A common example of this is adding 'Try again' to the end of an error message. The user only needs to be informed that the operation was not successful. Let them determine their next step.
+Notification banners should not mention things that are already obvious to the user. A common example of this is adding 'Try again' to the end of an error message. The user only needs to be informed that the operation was not successful.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Select a size before adding to cart. That password is already taken.   | There is a connection problem on our side. Try again later.                    |
+|  That password is already taken.   | Select a size before adding to cart.                    |
 
 
 ## Do Not be Ambiguous

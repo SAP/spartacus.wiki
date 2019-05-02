@@ -16,4 +16,4 @@ At no point should any form field page have a main action that is greyed out.
 
 The user should be free to click on the action button when all fields are empty to generate relevant inline and page notifications.
 
-![always enabled](assets/ux/action_forms/blank_form_advancement.png)
+![always enabled](assets/ux/action_forms/never_disabled.png)

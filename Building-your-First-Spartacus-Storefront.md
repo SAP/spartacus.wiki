@@ -100,7 +100,7 @@ In order to use Spartacus, your new Angular app needs to import Spartacus librar
 
 3. Add the following lines to the `NgModule/imports` section, below existing `BrowserModule` and `AppRoutingModule` statements, but before the last `],` (closing square bracket):
   
- ```typescript
+   ```typescript
    StorefrontModule.withConfig({
        backend: {
          occ: {
@@ -120,7 +120,7 @@ In order to use Spartacus, your new Angular app needs to import Spartacus librar
        }
      }),
      ConfigModule.withConfigFactory(defaultCmsContentConfig)
- ```
+   ```
    Don't forget to add a comma to the module entry before `StorefrontModule`.
 
 4. Save the file. The final version of  `mystore/src/app/app.module.ts` should look like this:

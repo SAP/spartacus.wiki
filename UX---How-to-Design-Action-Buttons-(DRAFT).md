@@ -25,6 +25,10 @@ It should be emphasized much less than the 'primary' action in visual design con
 Users should not confuse it with the more 'recommended' primary action button, but it should remain the same dimensions and be directly aligned with the primary action to show the user that it is a parallel choice.
 This button is most often placed directly below the primary action button.
 
+**Common Uses**
+
+![primary action examples](assets/ux/action_how/reverse_action_examples.png)
+
 ## Reverse Action Buttons
 
 ![cancel button](assets/ux/action_how/cancel_button.png)

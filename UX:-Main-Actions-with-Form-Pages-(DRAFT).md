@@ -10,7 +10,7 @@ Action buttons on form field pages should always be enabled. Clicking on the act
 
 At no point should any form field page have a main action that is greyed out.
 
-![always enabled](assets/ux/action_forms/never_disabled.png)
+![always enabled](assets/ux/action_forms/always_enabled.png)
 
 ## Blank Form Advancement
 

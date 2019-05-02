@@ -51,7 +51,7 @@ Notification banners should not mention things that are already obvious to the u
 
 ## Do Not be Ambiguous
 
-Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+Users care less about the error than they do about what went wrong. While it is nice to know something did not work, it is more constructive to know why.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
@@ -60,7 +60,7 @@ Shoppers are not software developers and do not understand backend technical err
 
 ## Do Not Blame the User
 
-Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+In an effort to never appear to blame the user, it is best to never attribute (via pronouns) an error or a success to users.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    

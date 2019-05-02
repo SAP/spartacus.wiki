@@ -9,6 +9,9 @@ This button is designed to grab the user's attention, and communicate that this 
 If there is a choice of forward moving actions, this one is used to highlight the most commonly used of the group.
 It is recommended to have only ONE primary forward action on any given page.
 
+**Common Uses**
+![primary action examples](assets/ux/action_how/primary_action_examples.png)
+
 ## Secondary (Neutral) Action Buttons
 
 ![pick up in store button](assets/ux/action_how/pickup_in_store_button.png)

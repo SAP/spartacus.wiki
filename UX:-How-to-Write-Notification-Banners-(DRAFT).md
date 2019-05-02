@@ -30,3 +30,39 @@ Shoppers are not software developers and do not understand backend technical err
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
 | I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |
+
+## Do not use 'Please' and 'Sorry'
+
+There are differences between interacting with people vs. computers. While it is customary to say please and sorry to fellow citizens, it can be perceived as shallow and disingenuous when it comes form an automated system. This is mostly because people understand they are dealing with a machine, and machine's do not feel
+
+| DO NOT USE | DO USE                 |
+| ------- | ------------------------- |                                                                                                    
+| Sorry, that password is already taken.
+Please try again   | That email is already taken.                    |
+
+
+## Do Not State the Obvious
+
+Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+
+| DO NOT USE | DO USE                 |
+| ------- | ------------------------- |                                                                                                    
+| I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |
+
+
+## Do Not be Ambiguous
+
+Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+
+| DO NOT USE | DO USE                 |
+| ------- | ------------------------- |                                                                                                    
+| I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |
+
+
+## Do Not Blame the User
+
+Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+
+| DO NOT USE | DO USE                 |
+| ------- | ------------------------- |                                                                                                    
+| I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |

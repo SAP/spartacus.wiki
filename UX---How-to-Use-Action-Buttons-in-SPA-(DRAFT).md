@@ -1,8 +1,14 @@
-Spartacus is based on a Single Page Application design pattern, but there are still pages that are rendered in the storefront. The concept of a "page" is key to the web and cannot be avoided: pages are identified by URLs, indexed by search engines, shared through social media, stored in browser history, and so on. Pages are fundamental to end users, and to the content creation process as well.
+This section details the context in which different action buttons should be used in SPA.
 
-## Title
+## Primary (Forward) Action Buttons
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
+This action button style is dedicated to the most important action on any given page.
+
+This button is designed to grab the user's attention, and communicate that this is the way forward to accomplish their tasks.
+
+If there is a choice of forward moving actions, this one is used to highlight the most commonly used of the group.
+
+It is recommended to have only ONE primary forward action on any given page.
 
 ## Title
 

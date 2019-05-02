@@ -10,6 +10,7 @@ If there is a choice of forward moving actions, this one is used to highlight th
 It is recommended to have only ONE primary forward action on any given page.
 
 **Common Uses**
+
 ![primary action examples](assets/ux/action_how/primary_action_examples.png)
 
 ## Secondary (Neutral) Action Buttons

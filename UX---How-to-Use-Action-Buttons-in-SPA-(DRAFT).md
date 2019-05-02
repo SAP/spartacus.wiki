@@ -14,20 +14,11 @@ It should be emphasized much less than the 'primary' action in visual design con
 Users should not confuse it with the more 'recommended' primary action button, but it should remain the same dimensions and be directly aligned with the primary action to show the user that it is a parallel choice.
 This button is most often placed directly below the primary action button.
 
-**Note**: To simplify the initial setup for projects, if the page layout configuration is incomplete, all page slots are rendered on the page. In addition, a warning is printed to the console, along with information about the available page slots that could be configured.
+## Reverse Action Buttons
 
-## Title
+This reverse action button is reserved exclusively for actions that take the user backwards. 
+In the most serious cases, this button style signals to the user that this is the path to 'flee' from situations which they may find uncomfortable or confusing. In less serious cases, it is simply used to indicate the backwards direction in a series of steps (a wizard) or a flow.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
+## Icon Driven Action Button
 
-## Title
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
-
-### Title
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
-
-### Title
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
+Some action buttons may be paired with icons within the button itself to emphasize that the action may lead to external locations such as user hard drives (in the case of downloads) or printers. The icon is used to draw attention to the user that this action (although primary) may not lead directly to another page. In a normal storefront context, icons are not commonly used.

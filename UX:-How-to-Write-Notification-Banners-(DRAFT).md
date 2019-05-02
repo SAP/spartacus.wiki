@@ -37,8 +37,7 @@ There are differences between interacting with people vs. computers. While it is
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Sorry, that password is already taken.
-Please try again   | That email is already taken.                    |
+| Sorry, that password is already taken. Please try again   | That email is already taken.                    |
 
 
 ## Do Not State the Obvious

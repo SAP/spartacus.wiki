@@ -55,7 +55,7 @@ Shoppers are not software developers and do not understand backend technical err
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |
+| Your email could not be sent   | Mail not sent. No internet connection.                    |
 
 
 ## Do Not Blame the User

@@ -21,3 +21,14 @@ Banners should be as short and clear as possible.
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
 | The email address you entered is already being used by another account. Please try again.   | That email is already taken.                    |
+
+
+## Nothing Technical
+
+Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+
+| DO NOT USE | DO USE                 |
+| ------- | ------------------------- |                                                                                                    
+| I / O Error
+Syntax Error
+Server is not available   | There is a connection problem on our side. Try again later.                    |

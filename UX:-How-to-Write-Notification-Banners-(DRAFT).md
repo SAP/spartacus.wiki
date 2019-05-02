@@ -65,5 +65,5 @@ In an effort to never appear to blame the user, it is best to NEVER attribute (v
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
 | **Your** new password was updated successfully   | New password updated successfully                    |
-| Your search found nothing   | The search term yielded no results                    |
-| You must fill in these fields   | These fields are mandatory                    |
+| **Your** search found nothing   | The search term yielded no results                    |
+| **You** must fill in these fields   | These fields are mandatory                    |

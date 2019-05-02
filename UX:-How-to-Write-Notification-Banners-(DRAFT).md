@@ -33,7 +33,7 @@ Shoppers are not software developers and do not understand backend technical err
 
 ## Do not use 'Please' and 'Sorry'
 
-There are differences between interacting with people vs. computers. While it is customary to say please and sorry to fellow citizens, it can be perceived as shallow and disingenuous when it comes form an automated system. This is mostly because people understand they are dealing with a machine, and machine's do not feel
+There are differences between interacting with people vs. computers. While it is customary to say please and sorry to fellow citizens, it can be perceived as shallow and disingenuous when it comes form an automated system. This is mostly because people understand they are dealing with a machine, and machine's do not feel.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
@@ -42,11 +42,11 @@ There are differences between interacting with people vs. computers. While it is
 
 ## Do Not State the Obvious
 
-Shoppers are not software developers and do not understand backend technical errors. Users need to know that something has failed and what their next step to accomplish their goals should be.
+Notification banners should not mention things that are already obvious to the user. A common example of this is adding 'Try again' to the end of an error message. The user only needs to be informed that the operation was not successful. Let them determine their next step.
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| I / O Error / Syntax Error / Server is not available   | There is a connection problem on our side. Try again later.                    |
+| Select a size before adding to cart. That password is already taken.   | There is a connection problem on our side. Try again later.                    |
 
 
 ## Do Not be Ambiguous

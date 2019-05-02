@@ -18,7 +18,7 @@ When writing the text message for notification banners, these rules should alway
 
 Banners should be as short and clear as possible.
 
-| Version | Theme                     | Note                                                                                                         |
+| Version | Theme                                                                                                        |
 | ------- | ------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | 1.0.0   | sparta                    | standard theme for 1.0.0 release                                                                             |
 | 1.0.1   | sparta                    | _patch_ release with a sparta theme fix                                                                      |

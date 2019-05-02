@@ -11,6 +11,8 @@ It is recommended to have only ONE primary forward action on any given page.
 
 ## Secondary (Neutral) Action Buttons
 
+![pick up in store button](assets/ux/action_how/pickup_in_store_button.png)
+
 This action button style is most often used as an alternative that is NOT the most common way forward.
 It should be emphasized much less than the 'primary' action in visual design considerations such as color and luminosity.
 Users should not confuse it with the more 'recommended' primary action button, but it should remain the same dimensions and be directly aligned with the primary action to show the user that it is a parallel choice.

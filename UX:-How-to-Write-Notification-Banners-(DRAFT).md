@@ -37,7 +37,7 @@ There are differences between interacting with people vs. computers. While it is
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-| Sorry, that password is already taken. Please try again   | That email is already taken.                    |
+| Sorry, that email is already taken. Please try again   | That email is already taken.                    |
 
 
 ## Do Not State the Obvious
@@ -46,7 +46,6 @@ Notification banners should not mention things that are already obvious to the u
 
 | DO NOT USE | DO USE                 |
 | ------- | ------------------------- |                                                                                                    
-|  Product not added to cart. Try again.   | Select a size before adding to cart.   |
 |  Product not added to cart. Try again.   | Select a size before adding to cart.   |
 
 

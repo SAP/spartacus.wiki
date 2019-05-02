@@ -27,7 +27,7 @@ This button is most often placed directly below the primary action button.
 
 **Common Uses**
 
-![primary action examples](assets/ux/action_how/reverse_action_examples.png)
+![primary action examples](assets/ux/action_how/secondary_action_examples.png)
 
 ## Reverse Action Buttons
 

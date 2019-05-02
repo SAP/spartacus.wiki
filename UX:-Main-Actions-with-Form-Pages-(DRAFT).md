@@ -8,12 +8,12 @@ Action buttons on form field pages should always be enabled. Clicking on the act
 
 ## Submit, Continue and Similar Actions Should **ALWAYS** be Enabled
 
-Action buttons on form field pages should always be enabled. Clicking on the action should generate relevant inline and page notifications.
+At no point should any form field page have a main action that is greyed out.
 
 ![always enabled](assets/ux/action_forms/never_disabled.png)
 
 ## Submit, Continue and Similar Actions Should **ALWAYS** be Enabled
 
-Action buttons on form field pages should always be enabled. Clicking on the action should generate relevant inline and page notifications.
+The user should be free to click on the action button when all fields are empty to generate relevant inline and page notifications.
 
 ![always enabled](assets/ux/action_forms/blank_form_advancement.png)

@@ -26,9 +26,9 @@ New CMS components are being used to display the language and currency selectors
 
 Workarounds:
 
-- You can change the language or currency in the URL. For example, when you first load the storefront, you will see www.domain.com/en/USD/. You can change `en` to `de` to show German, and `USD` to `JPY` to show Japanese Yen.
+- You can change the language or currency in the URL. For example, when you first load the storefront, you will see `www.domain.com/en/USD/`. You can change `en` to `de` to show German, and `USD` to `JPY` to show Japanese Yen.
 
-- You can display the store finder by adding `store-finder` after the language and currency entities. For example: www.domain.com/en/USD/en/USD/store-finder.
+- You can display the store finder by adding `store-finder` after the language and currency entities. For example: `www.domain.com/en/USD/en/USD/store-finder`.
 
 ### Refresh Issue
 

@@ -193,7 +193,7 @@ These settings are described in more detail in the Spartacus documentation. Here
 
 # Adding the Storefront to app.component.html
 
-This procedure adds the storefront component `cx-storefront` to `app.component.html`. Doing will display your storefront app in your browser.
+This procedure adds the storefront component `cx-storefront` to `app.component.html`. Doing so will display your storefront app in your browser.
 
 1. Open `mystore/src/app/app.component.html` with a text editor.
 

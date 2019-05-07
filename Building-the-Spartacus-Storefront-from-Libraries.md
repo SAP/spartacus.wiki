@@ -85,7 +85,7 @@ Note: If Spartacus libraries are in beta, change "alpha" to "beta". The ~ instru
 
 # Adding Import Declarations and Storefront Configuration Settings
 
-In order to use Spartacus, your new Angular app needs to import Spartacus libraries.
+To use Spartacus, your new Angular app needs to import Spartacus libraries.
 
 1. Open `mystore/src/app/app.module.ts` using a text editor.
 

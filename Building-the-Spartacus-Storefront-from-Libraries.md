@@ -79,7 +79,7 @@ The dependencies in this procedure are required by the Spartacus storefront.
    yarn install
    ```
 
-Note: If Spartacus libraries are in beta, change "alpha" to "beta". The ~ instructs yarn to use the latest minor (x.y) version, whereas the ^ instructs yarn to use the latest patch version (x.y.z). However because Spartacus libraries have "-alpha.1", yarn will only install the latest alpha releases (it won't automatically use beta versions).
+Note: If Spartacus libraries are in beta, change "alpha" to "beta". The ~ instructs yarn to use the latest minor (x.y) version, whereas the ^ instructs yarn to use the latest patch version (x.y.z). However, because Spartacus libraries have "-alpha.1", yarn will only install the latest alpha releases (it won't automatically use beta versions).
 
 
 

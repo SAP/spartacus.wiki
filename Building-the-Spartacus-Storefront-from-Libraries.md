@@ -92,7 +92,7 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
 2. Add the following lines to the top of the file, below existing import statements.
 
    ```typescript
-   import { StorefrontModule } from "@spartacus/storefront";
+   import { StorefrontModule } from '@spartacus/storefront';
    import { ConfigModule } from '@spartacus/core';
    import { translations } from '@spartacus/storefront';
    import { defaultCmsContentConfig } from '@spartacus/storefront';

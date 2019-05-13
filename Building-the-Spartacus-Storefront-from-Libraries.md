@@ -1,8 +1,6 @@
-The following instructions describe how to build a storefront application using  published Spartacus libraries.
+The following instructions describe how to build a storefront application using published Spartacus libraries.
 
 To build the Spartacus project from source, see [[Contributor Setup]].
-
-
 
 # Prerequisites
 
@@ -24,8 +22,6 @@ Release 1905 recommended, but it will work with 1811 and 1808, with reduced func
 
 For more information, see [[Installing SAP Commerce Cloud]]. If you are not using the latest version of SAP Commerce Cloud, see [Working with Older Versions of SAP Commerce Cloud](https://github.com/SAP/cloud-commerce-spartacus-storefront/tree/develop/docs/archived_installation_docs) for installation instructions appropriate to your version.
 
-
-
 # Creating a New Angular App
 
 In the following procedure, we create a new Angular application with the name `mystore`.
@@ -45,8 +41,6 @@ In the following procedure, we create a new Angular application with the name `m
    cd mystore
    ```
 
-
-
 # Adding Peer Dependencies to the Storefront
 
 The dependencies in this procedure are required by the Spartacus storefront.
@@ -56,17 +50,18 @@ The dependencies in this procedure are required by the Spartacus storefront.
 2. Add the following dependencies to the `dependencies` section of `package.json`:
 
    ```json
-   "@angular/pwa": "^0.12.0",
-   "@angular/service-worker": "~7.2.0",
+   "@angular/pwa": "^0.13.7",
+   "@angular/service-worker": "~7.2.11",
    "@ng-bootstrap/ng-bootstrap": "^4.0.1",
    "@ng-select/ng-select": "^2.13.2",
-   "@ngrx/effects": "~7.0.0",
-   "@ngrx/router-store": "~7.0.0",
-   "@ngrx/store": "~7.0.0",
-   "bootstrap": "^4.1.3",
-   "ngrx-store-localstorage": "^5.1.0",
+   "@ngrx/effects": "~7.4.0",
+   "@ngrx/router-store": "~7.4.0",
+   "@ngrx/store": "~7.4.0",
+   "bootstrap": "^4.2.1",
    "i18next": "^15.0.6",
    "i18next-xhr-backend": "^2.0.1",
+   "ngrx-store-localstorage": "^7.0.0",
+   "rxjs": "^6.4.0",
    
    "@spartacus/core": "~0.1.0-alpha.1",
    "@spartacus/storefront": "~0.1.0-alpha.1",

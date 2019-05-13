@@ -177,7 +177,7 @@ The import statements import either modules, or default data needed by Spartacus
 
 These settings are described in more detail in the Spartacus documentation. The following is a brief summary:
 
-- `backend.occ` (`baseUrl`, `prefix`): When combined, `baseUrl` and `prefix` form the basis for all OCC REST API calls to your SAP Commerce Cloud server. The value of `https://localhost:9002` is valid if you have installed SAP Commerce Cloud on a local machine. The value of `rest/v2` is the default OCC REST API path. Change these values depending on the URL of your SAP Commerce Cloud server, and your prefix configuration.
+- `backend.occ` (`baseUrl`, `prefix`): When combined, the `baseUrl` and `prefix` paramters form the basis for all OCC REST API calls to your SAP Commerce Cloud server. The value of `https://localhost:9002` is valid if you have installed SAP Commerce Cloud on a local machine. The value of `rest/v2` is the default OCC REST API path. Change these values depending on the URL of your SAP Commerce Cloud server, and your prefix configuration.
 
   **Note:** Your server is properly configured if you can display the Open API documentation (for example, `https://localhost:9002/rest/v2/swagger-ui.html`)
 

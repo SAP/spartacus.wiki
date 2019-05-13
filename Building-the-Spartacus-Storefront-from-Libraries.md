@@ -34,7 +34,7 @@ In the following procedure, we create a new Angular application with the name `m
    ng new mystore --style=scss
    ```
 
-3. When prompted if you would like add Angular routing, enter `y` for yes.
+3. When prompted if you would like add Angular routing, enter `n` for 'no'.
 
 4. The folder `mystore` and the new app are created. Access the newly created folder with the following command:
    ```bash
@@ -47,7 +47,7 @@ The dependencies in this procedure are required by the Spartacus storefront.
 
 1. Open `mystore/package.json` using a text editor.
 
-2. Add the following dependencies to the `dependencies` section of `package.json`:
+2. Add the following dependencies to the end of the `dependencies` section of `package.json`. Make sure to add a comma to the last statement in this section.
 
    ```json
    "@angular/pwa": "^0.13.7",
@@ -65,7 +65,7 @@ The dependencies in this procedure are required by the Spartacus storefront.
    
    "@spartacus/core": "~0.1.0-alpha.1",
    "@spartacus/storefront": "~0.1.0-alpha.1",
-   "@spartacus/styles": "~0.1.0-alpha.1",
+   "@spartacus/styles": "~0.1.0-alpha.1"
    ```
 
 3. From the terminal window, within `mystore`, install the dependencies by running the following command:

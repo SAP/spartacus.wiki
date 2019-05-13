@@ -124,7 +124,6 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
    import { BrowserModule } from '@angular/platform-browser';
    import { NgModule } from '@angular/core';
    
-   import { AppRoutingModule } from './app-routing.module';
    import { AppComponent } from './app.component';
    
    import { StorefrontModule } from "@spartacus/storefront";
@@ -138,7 +137,6 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
      ],
      imports: [
        BrowserModule,
-       AppRoutingModule,
        StorefrontModule.withConfig({
            backend: {
              occ: {

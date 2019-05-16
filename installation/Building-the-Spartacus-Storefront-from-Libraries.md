@@ -50,7 +50,7 @@ The dependencies in this procedure are required by the Spartacus storefront.
 
 1. Open `mystore/package.json` using a text editor.
 
-2. Add the following dependencies to the end of the `dependencies` section of `package.json`. Make sure to add a comma to the last statement in this section.
+2. Add the following dependencies to the end of the `dependencies` section of `package.json`. 
 
    ```json
    "@angular/pwa": "^0.13.7",
@@ -71,13 +71,20 @@ The dependencies in this procedure are required by the Spartacus storefront.
    "@spartacus/styles": "~0.1.0-alpha.1"
    ```
 
+   Note: Make sure to add a comma to the end of the last dependency statement listed in this section. For example, the last statement in your new app might be `"zone.js": "~0.8.26"`; add a comma after `.26"`.
+
+
 3. From the terminal window, within `mystore`, install the dependencies by running the following command:
 
    ```bash
    yarn install
    ```
 
-**Note:** If Spartacus libraries are in beta, change `alpha` to `beta`. The `~` instructs yarn to use the latest minor version (x.y), whereas the `^` instructs yarn to use the latest patch version (x.y.z). However, because Spartacus libraries have `-alpha.1`, yarn will only install the latest alpha releases (it won't automatically use beta versions).
+**Note:** 
+
+(1) If Spartacus libraries are in beta, change `alpha` to `beta`. The `~` instructs yarn to use the latest minor version (x.y), whereas the `^` instructs yarn to use the latest patch version (x.y.z). However, because Spartacus libraries have `-alpha.1`, yarn will only install the latest alpha releases (it won't automatically use beta versions).
+
+(2) If you are updating an existing app, and changing dependencies, it's best of you delete the `node_modules` folder before running the install command.
 
 ## Adding Import Declarations and Storefront Configuration Settings
 

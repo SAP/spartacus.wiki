@@ -99,7 +99,7 @@ We plan to release updates to the Spartacus libraries every 2 weeks.
 
 Besides bug fixes and continuous improvement to user experience and performance, the following features are part of our roadmap *(with obligatory reminder about forward-looking statements and plans change over time)*. Feedback always welcome - contact Bill through our [Slack workspace](https://join.slack.com/t/spartacus-storefront/shared_invite/enQtNDM1OTI3OTMwNjU5LTRiNTFkMDJlZjRmYTBlY2QzZTM3YWNlYzJkYmEwZDY2MjM0MmIyYzdhYmQwZDMwZjg2YTAwOGFjNDBhZDYyNzE). 
 
-End of Q2 2019:
+End of Q3 2019:
 - Buy online, pickup in store
 - Guest checkout
 - ASM - support for direct cart and checkout assistance 
@@ -108,7 +108,7 @@ End of Q2 2019:
 - Captcha
 - Partial usage of Spartacus storefront libraries
 
-Q3 2019 and beyond:
+Planned for Q4 2019 and beyond:
 - Saved carts and wish lists
 - Accessibility features
 - Performance improvements through implementation of more cache-first networking

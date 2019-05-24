@@ -67,8 +67,9 @@ The dependencies in this procedure are required by the Spartacus storefront.
    "rxjs": "^6.4.0",
    
    "@spartacus/core": "~0.1.0-alpha.1",
+   "@spartacus/styles": "~0.1.0-alpha.1",
+   "@spartacus/assets": "~0.1.0-alpha.1",
    "@spartacus/storefront": "~0.1.0-alpha.1",
-   "@spartacus/styles": "~0.1.0-alpha.1"
    ```
 
    Note: Make sure to add a comma to the end of the last dependency statement listed in this section. For example, the last statement in your new app might be `"zone.js": "~0.8.26"` so you would need to add a comma after `.26"`.
@@ -84,7 +85,7 @@ The dependencies in this procedure are required by the Spartacus storefront.
 
 (1) If Spartacus libraries are in beta, change `alpha` to `beta`. The `~` instructs yarn to use the latest minor version (x.y), whereas the `^` instructs yarn to use the latest patch version (x.y.z). However, because Spartacus libraries have `-alpha.1`, yarn will only install the latest alpha releases (it won't automatically use beta versions).
 
-(2) If you are updating an existing app, and changing dependencies, it's recommend that you delete the `node_modules` folder before running the install command.
+(2) If you are updating an existing app, and changing dependencies, it's recommended that you delete the `node_modules` folder before running the install command.
 
 ## Adding Import Declarations and Storefront Configuration Settings
 
@@ -95,10 +96,9 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
 2. Add the following lines to the top of the file, below existing import statements.
 
    ```typescript
-   import { StorefrontModule } from '@spartacus/storefront';
    import { ConfigModule } from '@spartacus/core';
-   import { translations } from '@spartacus/storefront';
-   import { defaultCmsContentConfig } from '@spartacus/storefront';
+   import { translations } from '@spartacus/assets';
+   import { StorefrontModule, defaultCmsContentConfig } from '@spartacus/storefront';
    ```
 
 3. Add the following lines to the `NgModule/imports` section, below existing `BrowserModule` and `AppRoutingModule` statements, but before the last `],` (closing square bracket):
@@ -137,10 +137,9 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
    
    import { AppComponent } from './app.component';
    
-   import { StorefrontModule } from "@spartacus/storefront";
-   import { translations } from '@spartacus/storefront';
-   import { defaultCmsContentConfig } from '@spartacus/storefront';
    import { ConfigModule } from '@spartacus/core';
+   import { translations } from '@spartacus/assets';
+   import { StorefrontModule, defaultCmsContentConfig } from '@spartacus/storefront';
    
    @NgModule({
      declarations: [
@@ -178,7 +177,7 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
 
 ### Import Statements
 
-The import statements import either modules, or default data needed by Spartacus.
+The import statements import either modules or default data needed by Spartacus.
 
 ### StorefrontModule Settings
 

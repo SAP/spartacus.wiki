@@ -24,5 +24,6 @@ The following is an ever expanding suite of documentation that explains how to c
 - [[Global Configuration in Spartacus (DRAFT)]]
 - [[HTTP Error Handling]]
 - [[Icon Library (DRAFT)]]
+- [[Internationalization (i18n) (DRAFT)]]
 - [[Page Layout]]
 - [[SEO Capabilities]]

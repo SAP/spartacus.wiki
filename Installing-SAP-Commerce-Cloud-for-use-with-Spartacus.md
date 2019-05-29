@@ -1,16 +1,16 @@
 The following instructions describe how to install and configure SAP Commerce Cloud release 1905 for use by a Spartacus storefront. This example uses the `b2c_acc_plus` recipe included in SAP Commerce Cloud as an example, but you can use you own sample data or recipe.
 
 The steps are:
-1. Set up a new instance of SAP Commerce Cloud
-2. Configure SAP Commerce Cloud to accept OCC REST API calls
-3. Install Spartacus Sample Data Addon (optional)
-4. Configure the CORS filter settings (optional)
+1. Set up SAP Commerce Cloud
+2. Configure OCC credentials
+3. Install the Spartacus sample data add-on (optional)
+4. Configure CORS (optional)
 
 
 
 
 
-### Set up a new instance of SAP Commerce Cloud
+### Setting up SAP Commerce Cloud
 
 For more information concerning installation of SAP Commerce Cloud using recipes, see [this help document](https://help.sap.com/viewer/a74589c3a81a4a95bf51d87258c0ab15/1905/en-US/8c46c266866910149666a0fe4caeee4e.html?q=Installing%20SAP%20Commerce%20Using%20Installer%20Recipes).
 
@@ -47,7 +47,7 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
 
 
-### Configure SAP Commerce Cloud to Accept OCC REST API calls
+### Configuring OCC credentials
 
 Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not require authentication. For example, you can display:
 
@@ -82,15 +82,15 @@ For more information about OCC configuration, see [this help document](https://h
 
 
 
-### Install Spartacus Sample Data Addon (optional)
+### Installing the Spartacus sample data add-on (optional)
 
 The Spartacus Sample Data Addon makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
 
-— coming soon — 
+The addon is not yet available, but will be released soon.
 
 
 
-### Configure the CORS filter settings (optional)
+### Configuring CORS (optional)
 
 CORS (Cross-Origin Resource Sharing) defines a way for a browser and a server to decide which cross-origin requests for restricted resources can or cannot be allowed. Certain Spartacus functionality such as checkout may not work properly if the CORS OCC REST API settings are not configured properly in SAP Commerce Cloud.
 

@@ -1,6 +1,7 @@
 The following instructions describe how to install and configure SAP Commerce Cloud release 1905 for use by a Spartacus storefront. This example uses the `b2c_acc_plus` recipe included in SAP Commerce Cloud as an example, but you can use you own sample data or recipe.
 
 The steps are:
+
 1. Set up SAP Commerce Cloud
 2. Configure OCC credentials
 3. Install the Spartacus sample data add-on (optional)
@@ -35,16 +36,17 @@ For more information concerning installation of SAP Commerce Cloud using recipes
    ```
    ./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda initialize
    ```
-   
+
    Initialization of the out-of-the-box b2c_acc_plus recipe can take about 30 minutes. Sample data for this recipe includes Electronics and Apparel sample stores.
 
 5. Start SAP Commerce Cloud with the following command:
 
    ```
    ./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda start
-   ``` 
+   ```
 
 6. Verify that the system is working.
+
    - Display the Admin Console: https://localhost:9002
    - Display Backoffice: https://localhost:9002/backoffice
    - Display the Accelerator Electronics storefront: https://localhost:9002/yacceleratorstorefront/?site=electronics
@@ -78,10 +80,28 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
 
 4. Click the Import Content button.
 
+5. You can verify that it's working using the following curl command:
+
+   ```bash
+   curl -k -d "client_id=mobile_android&client_secret=secret&grant_type=client_credentials" -X POST https://localhost:9002/authorizationserver/oauth/token
+   ```
+
+   The curl command sends a POST request for an access token, using the client ID and password added to the backend. The command should return something similar to the following:
+
+   ```bash
+   {
+     "access_token" : "550d9a25-87c8-4e76-af21-6174a1e56d5c",
+     "token_type" : "bearer",
+     "expires_in" : 41809,
+     "scope" : "basic openid"
+   }
+   ```
+
+   
 
 For more information about OCC configuration, see [this help document](https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/latest/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff).
 
-**Start Spartacus!** After you have configured SAP Commerce Cloud to accept OCC REST API calls, you can set up and start your storefront. See [[Building the Spartacus Storefront from Libraries]] for more information.
+**You can now start Spartacus!** After you have configured SAP Commerce Cloud to accept OCC REST API calls, you can set up and start your storefront. See [[Building the Spartacus Storefront from Libraries]] for more information.
 
 
 

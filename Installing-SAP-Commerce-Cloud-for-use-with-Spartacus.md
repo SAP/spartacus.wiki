@@ -54,7 +54,7 @@ Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not 
 - Display Open API documentation: https://localhost:9002/rest/v2/swagger-ui.html
 - Display information about the Electronics base store: https://localhost:9002/rest/v2/electronics/basestores/electronics
 
-To be able to register users and check out, SAP Commerce Cloud must be configured with a client ID and password, and your Spartacus storefront sends this client ID and password initially when registering.
+To be able to register users and check out, SAP Commerce Cloud must be configured with a client ID and password. Your Spartacus storefront sends this client ID and password when communicating with the backend when required.
 
 To configure SAP Commerce Cloud to accept OCC REST API calls:
 

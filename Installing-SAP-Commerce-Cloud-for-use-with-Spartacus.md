@@ -22,7 +22,9 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
 3. Set up the recipe using the following command:
 
-   ```./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda```
+   ```
+   ./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda
+   ```
 
    If you are using Windows, change `./install.sh` to `install.bat`.
 
@@ -30,13 +32,17 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
 4. Initialize the system using the following command:
 
-   ```./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda initialize```
+   ```
+   ./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda initialize
+   ```
    
    Initialization of the out-of-the-box b2c_acc_plus recipe can take about 30 minutes. Sample data for this recipe includes Electronics and Apparel sample stores.
 
 5. Start SAP Commerce Cloud with the following command:
 
-   ```./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda start``` 
+   ```
+   ./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda start
+   ``` 
 
 6. Verify that the system is working.
    - Display the Admin Console: https://localhost:9002

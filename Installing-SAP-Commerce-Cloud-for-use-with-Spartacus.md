@@ -72,7 +72,6 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
 
 4. Click the Import Content button.
 
-5. Verify that the OCC REST API calls are working
 
 For more information about OCC configuration, see [this help document](https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/latest/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff).
 

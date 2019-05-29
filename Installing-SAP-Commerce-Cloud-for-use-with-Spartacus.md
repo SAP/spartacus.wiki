@@ -49,7 +49,7 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
 ### Configuring OCC credentials
 
-Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not require authentication. For example, you can display:
+Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not require authentication. For example, you can do the following:
 
 - Display Open API documentation: https://localhost:9002/rest/v2/swagger-ui.html
 - Display information about the Electronics base store: https://localhost:9002/rest/v2/electronics/basestores/electronics

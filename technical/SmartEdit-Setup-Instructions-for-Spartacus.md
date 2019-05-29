@@ -46,7 +46,7 @@ Pre-requisites:
 
    ```
    <script id="smartedit-injector" src="webApplicationInjector.js" data-smartedit-allow-origin="localhost:9002"></script>
-```
+   ```
 
    Replace `localhost:9002` with the domain of your server.
 

@@ -1,4 +1,8 @@
-The following instructions describe how to install and configure SAP Commerce Cloud release 1905 for use with a Spartacus storefront. 
+The following instructions describe how to install and configure SAP Commerce Cloud release 1905 for use by a Spartacus storefront. This example uses the `b2c_acc_plus` recipe as an example, but you can use you own sample data or recipe.
+
+The steps are:
+1. Install a new instance of SAP Commerce Cloud using the `b2c_acc_plus` recipe
+2. Configure SAP Commerce Cloud to accept OCC REST API calls
 
 ### Install a new instance of SAP Commerce Cloud using the `b2c_acc_plus` recipe
 
@@ -22,6 +26,8 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
    ```./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda initialize```
 
+  Initialization of the out-of-the-box b2c_acc_plus recipe can take about 30 minutes.
+
 5. Start the system with the following command:
 
    ```./install.sh -r b2c_acc_plus -A local_property:initialpassword.admin=nimda start``` 
@@ -30,6 +36,7 @@ For more information concerning installation of SAP Commerce Cloud using recipes
    - Display the console: https://localhost:9002
    - Display Backoffice: https://localhost:9002/backoffice
    - Display Accelerator Electronics storefront: https://localhost:9002/yacceleratorstorefront/?site=electronics
+
 
 
 ### Configure SAP Commerce Cloud to accept OCC REST API calls

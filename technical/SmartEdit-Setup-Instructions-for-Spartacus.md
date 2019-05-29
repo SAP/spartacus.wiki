@@ -1,7 +1,7 @@
 Pre-requisites:
 
 - SAP Commerce Cloud 1905 (expected release: May 29, 2019)
-  - with spacceleratorsamplesaddon installed
+  - optional: with Spartacus sample data add-on installed
 - Spartacus libraries, releases **0.1.0 alpha.4** or later, latest recommended
 
 ### Configuring SmartEdit to work with a Spartacus storefront
@@ -54,26 +54,26 @@ Pre-requisites:
 
 5. Ensure that the WCMS Cockpit Preview URL is set correctly.
 
-   - In Backoffice, in WCMS > Website > *your site*, click the WCMS Properties tab.
-
-   - Set the WCMS Cockpit Preview URL to your Spartacus web site. For this example, it should point to `https://localhost:4200`.
-
+   - In Backoffice, click WCMS > Website.
+   - Click your site (for example, Electronics), and then click the WCMS Properties tab.
+   - Set the WCMS Cockpit Preview URL to your Spartacus web site. For example, point to `https://localhost:4200`.
    - Click Save.
-   
+
 6. Ensure that the Spartacus site is whitelisted in Smartedit. There are many ways to do this; see the SmartEdit documentation for more information.
 
    - Log onto SmartEdit as an administrator.
-   
+
    - Click the Settings icon (the gear) at top right.
-   
+
    - Scroll down to whiteListedStorefronts, and add the exact URL of the Spartacus storefront.
-      For this example, it is:
-      
-      ``` 
-      [
-         "https://localhost:4200"
-      ]
-      ```
+     For this example, it is:
+
+     ```
+     [
+        "https://localhost:4200"
+     ]
+     ```
+
    - Select the checkbox warning about absolute URLs.   
 
    - Click Save.

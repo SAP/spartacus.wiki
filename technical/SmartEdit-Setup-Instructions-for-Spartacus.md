@@ -52,13 +52,16 @@ Pre-requisites:
 5. Ensure that the WCMS Cockpit Preview URL is set correctly.
 
    - In Backoffice, in WCMS > Website > *your site*, click the WCMS Properties tab.
+
    - Set the WCMS Cockpit Preview URL to your Spartacus web site. For this example, it should point to `https://localhost:4200`.
+
+   - Click Save.
    
 6. Ensure that the Spartacus site is whitelisted in Smartedit. There are many ways to do this; see the SmartEdit documentation for more information.
 
    - Log onto SmartEdit as an administrator.
    
-   - Click the Settings icon at top right.
+   - Click the Settings icon (the gear) at top right.
    
    - Scroll down to whiteListedStorefronts, and add the exact URL of the Spartacus storefront.
       For this example, it is:
@@ -68,7 +71,10 @@ Pre-requisites:
          "https://localhost:4200"
       ]
       ```
-   
+   - Select the checkbox warning about absolute URLs.   
+
+   - Click Save.
+
 7. Start the Angular app in SSL mode. Doing so will avoid an "unsafe scripting" message from the browser.
 
    `yarn start --ssl`

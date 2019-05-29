@@ -84,4 +84,4 @@ Pre-requisites:
    yarn start --ssl
    ```
 
-Note: If you start the app without SSL mode, the two references to `https://localhost:4200` must be changed to `http://localhost:4200`.
+Note: If you start the app without SSL mode, the two references to `https://localhost:4200` must be changed to `http://localhost:4200`. You might also see an "unsafe scripting" message from Chrome and other browsers, which you can bypass on Chrome by clicking the shield icon in the address bar and clicking

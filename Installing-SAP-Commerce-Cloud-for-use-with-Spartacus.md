@@ -81,6 +81,11 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
                                    ;client-side              ;hybris            ;basic        ;implicit,client_credentials                                     ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_implicit_callback;
                                    ;mobile_android           ;hybris            ;basic        ;authorization_code,refresh_token,password,client_credentials    ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_callback;
    ```
+The above sample and the sample from SAP Commerce Cloud documentation add the following client ID and password:
+- client ID: mobile_android
+- password (or secret): secret
+
+This client ID and password is what you add to your Spartacus storefront configuration. Note that these are just samples; you would use something different for your production environments.
 
 4. Click the Import Content button.
 

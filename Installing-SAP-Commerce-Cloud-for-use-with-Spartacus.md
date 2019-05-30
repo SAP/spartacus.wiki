@@ -66,6 +66,8 @@ Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not 
 
 To be able to register users and check out, SAP Commerce Cloud must be configured with a client ID and password. Your Spartacus storefront sends this client ID and password when communicating with the backend when required.
 
+Note: For more information about OCC configuration, see [this help document](https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/latest/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff).
+
 To configure SAP Commerce Cloud to accept OCC REST API calls:
 
 1. Display the Admin Console: https://localhost:9002.
@@ -99,9 +101,7 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
    }
    ```
 
-   
 
-For more information about OCC configuration, see [this help document](https://help.sap.com/viewer/d0224eca81e249cb821f2cdf45a82ace/latest/en-US/627c92db29ce4fce8b01ffbe478a8b3b.html#loio4079b4327ac243b6b3bd507cda6d74ff).
 
 **You can now start Spartacus!** After you have configured SAP Commerce Cloud to accept OCC REST API calls, you can set up and start your storefront. See [[Building the Spartacus Storefront from Libraries]] for more information.
 

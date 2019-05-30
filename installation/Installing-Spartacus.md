@@ -8,4 +8,4 @@ The following topics may also be of assistance while you are getting set up:
 
 - [[Compatibility Notes]]
 - [[Configuring the Base URL]]
-- [[Installing SAP Commerce Cloud]]
+- [[Installing SAP Commerce Cloud for use with Spartacus]]

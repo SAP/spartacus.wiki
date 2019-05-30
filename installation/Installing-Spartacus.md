@@ -9,3 +9,4 @@ The following topics may also be of assistance while you are getting set up:
 - [[Compatibility Notes]]
 - [[Configuring the Base URL]]
 - [[Installing SAP Commerce Cloud for use with Spartacus]]
+- [[Server–Side Rendering in Spartacus (DRAFT)]]

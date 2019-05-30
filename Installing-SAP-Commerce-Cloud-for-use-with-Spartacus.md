@@ -6,8 +6,8 @@ The steps are:
 
 1. Set up SAP Commerce Cloud
 2. Configure OCC credentials
-3. Install the Spartacus sample data add-on (optional)
-4. Configure CORS (optional)
+3. Configure CORS (optional to start but required for checkout)
+4. Install the Spartacus sample data add-on (optional)
 
 
 
@@ -81,11 +81,11 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
                                    ;client-side              ;hybris            ;basic        ;implicit,client_credentials                                     ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_implicit_callback;
                                    ;mobile_android           ;hybris            ;basic        ;authorization_code,refresh_token,password,client_credentials    ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_callback;
    ```
-The above sample and the sample from SAP Commerce Cloud documentation add the following client ID and password:
-- client ID: mobile_android
-- password (or secret): secret
+   The above sample and the sample from SAP Commerce Cloud documentation add the following client ID and password:
+   - client ID: mobile_android
+   - password (or secret): secret
 
-This client ID and password is what you add to your Spartacus storefront configuration. Note that these are just samples; you would use something different for your production environments.
+   This client ID and password is what you add to your Spartacus storefront configuration. Note that these are just samples; you would use something different for your production environments.
 
 4. Click the Import Content button.
 
@@ -112,17 +112,7 @@ This client ID and password is what you add to your Spartacus storefront configu
 
 
 
-
-
-### Installing the Spartacus sample data add-on (optional)
-
-The Spartacus Sample Data Addon makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
-
-The addon is not yet available, but will be released soon.
-
-
-
-### Configuring CORS (optional)
+### Configuring CORS (optional to start but required for checkout)
 
 CORS (Cross-Origin Resource Sharing) defines a way for a browser and a server to decide which cross-origin requests for restricted resources can or cannot be allowed. Certain Spartacus functionality such as checkout may not work properly if the CORS OCC REST API settings are not configured properly in SAP Commerce Cloud.
 
@@ -135,3 +125,12 @@ corsfilter.ycommercewebservices.allowedHeaders=origin content-type accept author
 ```
 
 For more information, [this help document](https://help.sap.com/viewer/9d346683b0084da2938be8a285c0c27a/latest/en-US/8c91f3a486691014b085fb11c44412ff.html).
+
+
+
+
+### Installing the Spartacus sample data add-on (optional)
+
+The Spartacus Sample Data Addon makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
+
+The addon is not yet available, but will be released soon.

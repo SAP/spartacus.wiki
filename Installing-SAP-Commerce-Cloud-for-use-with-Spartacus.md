@@ -15,7 +15,7 @@ At the end of this document, an alternate method for setting the SAP Commerce Cl
 
 
 
-### Setting up SAP Commerce Cloud
+# Setting up SAP Commerce Cloud
 
 For more information concerning installation of SAP Commerce Cloud using recipes, see [this help document](https://help.sap.com/viewer/a74589c3a81a4a95bf51d87258c0ab15/1905/en-US/8c46c266866910149666a0fe4caeee4e.html?q=Installing%20SAP%20Commerce%20Using%20Installer%20Recipes).
 
@@ -59,7 +59,7 @@ For more information concerning installation of SAP Commerce Cloud using recipes
 
 
 
-### Configuring OCC credentials
+# Configuring OCC credentials
 
 Out-of-the-box, SAP Commerce Cloud will reply to OCC REST API calls that do not require authentication. For example, you can do the following:
 
@@ -116,7 +116,7 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
 
 
 
-### Configuring CORS (optional to start but required for checkout)
+# Configuring CORS (optional to start but required for checkout)
 
 CORS (Cross-Origin Resource Sharing) defines a way for a browser and a server to decide which cross-origin requests for restricted resources can or cannot be allowed. Certain Spartacus functionality such as checkout may not work properly if the CORS OCC REST API settings are not configured properly in SAP Commerce Cloud.
 
@@ -132,13 +132,13 @@ For more information, [this help document](https://help.sap.com/viewer/9d346683b
 
 
 
-### Installing the Spartacus sample data addon (optional)
+# Installing the Spartacus sample data addon (optional)
 
 The [Spartacus Sample Data Addon](assets/spartacussampledataaddon.zip) makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
 
 The name of the new storefront base site is **electronics-spa**.
 
-##### Step 1: Download and install the Spartacus sample data addon
+#### Step 1: Download and install the Spartacus sample data addon
 
 1. [Download](assets/spartacussampledataaddon.zip) the Spartacus sample data add-on.
 
@@ -148,7 +148,7 @@ The name of the new storefront base site is **electronics-spa**.
 
    The `spartacussampledataaddon` folder can be stored anywhere in the `modules` folder. The `b2c-accelerator` folder is chosen as it contains other B2C sample data.
 
-##### Step 2: Create a new Spartacus-specific recipe
+#### Step 2: Create a new Spartacus-specific recipe
 
 1. In the `installer/recipes` folder, duplicate the `b2c_acc_plus` folder.
 
@@ -182,7 +182,7 @@ The name of the new storefront base site is **electronics-spa**.
 
 6. Save the file.
 
-##### Step 3: Set up SAP Commerce Cloud
+#### Step 3: Set up SAP Commerce Cloud
 
 Install the new recipe according to the instructions at the top of this document, but substituting the new recipe name. For example, to perform the first step:
 
@@ -197,7 +197,7 @@ Note: As the Spartacus sample data copies data from the Electronics store, the `
 
 
 
-### Alternate method for setting the SAP Commerce Cloud admin password 
+# Alternate method for setting the SAP Commerce Cloud admin password 
 
 Instead of including the admin password in every install command as required for release 1905, you can create a configuration file that is used each time.
 

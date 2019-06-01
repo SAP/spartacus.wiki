@@ -2,7 +2,7 @@
 
 *Last updated June 1, 2019 by Bill Marcotte, Senior Product Manager, Spartacus*
 
-This document describes what what is planned after release 1.0 of Spartacus
+This document describes what what is planned after release 1.0 of Spartacus.
 
 If you have any questions, use the 'help' channel of our [Slack workspace](https://join.slack.com/t/spartacus-storefront/shared_invite/enQtNDM1OTI3OTMwNjU5LTRiNTFkMDJlZjRmYTBlY2QzZTM3YWNlYzJkYmEwZDY2MjM0MmIyYzdhYmQwZDMwZjg2YTAwOGFjNDBhZDYyNzE). Feedback welcome!
 

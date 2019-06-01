@@ -2,12 +2,14 @@ The following instructions describe how to install and configure SAP Commerce Cl
 
 This example uses the `b2c_acc_plus` recipe included in SAP Commerce Cloud as an example, but you can use you own sample data or recipe as long as it includes cmsoccaddon and ycommercewebservices.
 
-The steps are:
+The steps described in this document are:
 
 1. Set up SAP Commerce Cloud
 2. Configure OCC credentials
 3. Configure CORS (optional to start but required for checkout)
 4. Install the Spartacus sample data add-on (optional)
+
+At the end of this document, an alternate method for setting the SAP Commerce Cloud admin password is provided.
 
 
 
@@ -81,7 +83,9 @@ To configure SAP Commerce Cloud to accept OCC REST API calls:
                                    ;client-side              ;hybris            ;basic        ;implicit,client_credentials                                     ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_implicit_callback;
                                    ;mobile_android           ;hybris            ;basic        ;authorization_code,refresh_token,password,client_credentials    ;ROLE_CLIENT             ;secret          ;http://localhost:9001/authorizationserver/oauth2_callback;
    ```
+
    The above sample and the sample from SAP Commerce Cloud documentation add the following client ID and password:
+
    - client ID: mobile_android
    - password (or secret): secret
 
@@ -128,9 +132,81 @@ For more information, [this help document](https://help.sap.com/viewer/9d346683b
 
 
 
+### Installing the Spartacus sample data addon (optional)
 
-### Installing the Spartacus sample data add-on (optional)
+The [Spartacus Sample Data Addon](assets/spartacussampledataaddon.zip) makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
 
-The Spartacus Sample Data Addon makes a copy of the Electronics storefront with changes that better suit the design of the out-of-the-box Spartacus style and content.
+The name of the new storefront base site is **electronics-spa**.
 
-The addon is not yet available, but will be released soon.
+##### Step 1: Download and install the Spartacus sample data addon
+
+1. [Download](assets/spartacussampledataaddon.zip) the Spartacus sample data add-on.
+
+2. Unzip the archive.
+
+3. Move the `spartacussampledataaddon` folder to `hybris/bin/modules/b2c-accelerator`. 
+
+   The `spartacussampledataaddon` folder can be stored anywhere in the `modules` folder. The `b2c-accelerator` folder is chosen as it contains other B2C sample data.
+
+##### Step 2: Create a new Spartacus-specific recipe
+
+1. In the `installer/recipes` folder, duplicate the `b2c_acc_plus` folder.
+
+2. Rename the copy of the `b2c_acc_plus` folder to `b2c_for_spartacus`.
+
+3. In `b2c_for_spartacus`, open `build.gradle` with a text editor.
+
+4. In the list of extensions, add the following:
+
+   ```
+   extName 'spartacussampledataaddon'
+   ```
+
+   You can put the new entry anywhere in the list of extensions, but it's usually added near electronicsstore. Example:
+
+   ```
+   extName 'electronicsstore'
+   extName 'apparelstore'
+   extName 'spartacussampledataaddon'
+   
+   ```
+
+5. In `addons { forStoreFronts('yacceleratorstorefront')`, add `spartacussampledataaddon` to the `names` list. Example:
+
+   ```
+    addons {
+        forStoreFronts('yacceleratorstorefront') {
+            names('spartacussampledataaddon', 'captchaaddon', ...
+   
+   ```
+
+6. Save the file.
+
+##### Step 3: Set up SAP Commerce Cloud
+
+Install the new recipe according to the instructions at the top of this document, but substituting the new recipe name. For example, to perform the first step:
+
+```
+./install.sh -r b2c_for_spartacus -A local_property:initialpassword.admin=nimda
+
+```
+
+When setting up your Spartacus storefront, set the base site in `app.module.ts` to **electronics-spa** (Electronics for Spartacus).
+
+Note: As the Spartacus sample data copies data from the Electronics store, the `electronicsstore` extension is required. Additionally, the time to initialize is longer as SAP Commerce Cloud is building both Electronics and Electronics for Spartacus.
+
+
+
+### Alternate method for setting the SAP Commerce Cloud admin password 
+
+Instead of including the admin password in every install command as required for release 1905, you can create a configuration file that is used each time.
+
+1. Create a file named `custom.properties` inside the `installer/recipes/customconfig` folder of your SAP Commerce Cloud folder.
+
+2. Add the following line: `initialpassword.admin=nimda`
+
+   Change `nimda` to the password you'd like to use. The use of `nimda` is by convention of older releases.
+
+3. Save the file.
+
+The next time you run the recipe install command, the settings inside `custom.properties` are used to build the `local.properties` file, and there's no need to include `-A local_property:initialpassword.admin=nimda`.

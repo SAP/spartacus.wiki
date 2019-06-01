@@ -7,7 +7,7 @@ The steps described in this document are:
 1. Set up SAP Commerce Cloud
 2. Configure OCC credentials
 3. Configure CORS (optional to start but required for checkout)
-4. Install the Spartacus sample data add-on (optional)
+4. Install the Spartacus sample data addon (optional)
 
 At the end of this document, an alternate method for setting the SAP Commerce Cloud admin password is provided.
 

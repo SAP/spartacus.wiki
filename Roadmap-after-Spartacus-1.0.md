@@ -64,7 +64,7 @@ The order shown generally reflects the order of prioritization. For example, gue
 #### B2C Features
 
 - Single-sign on integration with [SAP Customer Data Data from GIGYA](https://developers.gigya.com/display/GD/SAP+Commerce+Cloud)
-- Payments Request API ([W3 Documentation](https://www.w3.org/TR/payment-request/)
+- Payments Request API ([W3 Documentation](https://www.w3.org/TR/payment-request/))
 - Applied promotions
 - Favorites wish list
 - [Stock notifications](https://help.sap.com/viewer/4c33bf189ab9409e84e589295c36d96e/1905/en-US/2ad0f5f1bbcc47dfbba4f5cd7c6394c1.html)

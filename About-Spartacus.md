@@ -6,7 +6,7 @@ Spartacus is a lean, Angular-based JavaScript storefront for SAP Commerce Cloud.
 
 Spartacus is designed to be upgradable while maintaining full extendability. You'll be able to adopt new versions of Spartacus by updating the Spartacus libraries that we will regularly enhance.
 
-Our first release (1.0.0) is planned for May 2019, alongside SAP Commerce 1905. In the meantime, in order to ensure that the first release is as extendable and upgradable as we'd like, breaking changes will very likely be introduced. Please keep that in mind if you decide to start a project using the Spartacus storefront, prior to the first release.
+Our first release (1.0.0) is planned for June 2019, soon after the release of SAP Commerce Cloud 1905. In the meantime, in order to ensure that the first release is as extendable and upgradable as we'd like, breaking changes will very likely be introduced. Please keep that in mind if you decide to start a project using the Spartacus storefront, prior to the first release.
 
 ## Progressive
 

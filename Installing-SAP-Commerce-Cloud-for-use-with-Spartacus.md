@@ -203,7 +203,7 @@ When setting up your Spartacus storefront, set the base site in `app.module.ts` 
 
 Instead of including the admin password in every install command as required for release 1905, you can create a configuration file that is used each time.
 
-1. Create a file named `custom.properties` inside the `installer/recipes/customconfig` folder of your SAP Commerce Cloud folder.
+1. Create a file named `custom.properties` inside the `installer/customconfig` folder of your SAP Commerce Cloud folder.
 
 2. Add the following line: `initialpassword.admin=nimda`
 

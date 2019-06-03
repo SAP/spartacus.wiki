@@ -2,7 +2,7 @@ This document compiles frequently-asked or interesting questions we've received 
 
 ### Integrating with external identity provider
 
-Q: What's the best method to integrate Spartacus with an external Identity Provider such as OpenID Connect. 
+Q: What's the best method to integrate Spartacus with an external Identity Provider such as OpenID Connect?
 
 A: The guards `AuthGuard` (and `NotAuthGuard`) should work in this situation. They are responsible for:
 - preventing navigation to the url which is available only for authorized (or relevantly for non-authorized users)

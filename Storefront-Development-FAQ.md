@@ -1,5 +1,6 @@
 This document compiles frequently-asked or interesting questions we've received regarding developing with Spartacus libraries (not with contributing to source code).
 
+----
 ### Integrating with external identity provider
 
 Q: What's the best method to integrate Spartacus with an external Identity Provider such as OpenID Connect?
@@ -25,3 +26,5 @@ providers: [
 ```
 
 This is a proposed solution and has not been tested.
+
+(last updated June 3, 2019)

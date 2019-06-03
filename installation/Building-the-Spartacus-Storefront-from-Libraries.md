@@ -10,7 +10,7 @@ Before carrying out the procedures below, ensure the following front end and bac
 
 Your Angular development environment should include the following:
 
-- [Angular CLI](https://angular.io/): v7.3.7 or later, < v8.0.0
+- [Angular CLI](https://angular.io/): v8.0.0 or later, < v9.0.0
 - node.js: v10 or later, < v12
 - yarn: v1.15 or later
 
@@ -53,8 +53,8 @@ The dependencies in this procedure are required by the Spartacus storefront.
 2. Add the following dependencies to the end of the `dependencies` section of `package.json`. 
 
    ```json
-   "@angular/pwa": "^0.13.7",
-   "@angular/service-worker": "~7.2.11",
+   "@angular/pwa": "^0.800.0",
+   "@angular/service-worker": "~8.0.0",
    "@ng-bootstrap/ng-bootstrap": "^4.0.1",
    "@ng-select/ng-select": "^2.13.2",
    "@ngrx/effects": "~7.4.0",

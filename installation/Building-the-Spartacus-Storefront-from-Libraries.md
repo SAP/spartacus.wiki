@@ -18,7 +18,7 @@ Note: We're moving to Angular 8 for next release (around June 7, 2019). When tha
 - [Angular CLI](https://angular.io/): v8.0 or later
 - node.js: v10.9 or later, < v12
 
-### Installing Prerequisites
+### Installing the Prerequisite Development Tools
 
 There are a few ways you can install Angular and other prerequisite software. The following example installs yarn, node.js, and Angular CLI using [Homebrew](https://brew.sh), which was created for MacOS but also works on Linux and Windows 10 (through the Linux subsystem feature). 
 

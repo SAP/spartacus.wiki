@@ -20,7 +20,9 @@ Note: We're moving to Angular 8 for next release (around June 7, 2019). When tha
 
 ### Installing Prerequisites
 
-If you need to install Angular and other development software, using [Homebrew](https://brew.sh) is easiest. Install Homebrew then run the following commands:
+There are a few ways you can install Angular and other development software. The following example uses [Homebrew](https://brew.sh), which was created for MacOS but also works on Windows 10 and Linux. 
+
+Install Homebrew then run the following commands:
 
 ```
 brew install yarn

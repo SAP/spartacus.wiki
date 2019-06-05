@@ -18,6 +18,8 @@ Note: We're moving to Angular 8 for next release (around June 7, 2019). When tha
 - [Angular CLI](https://angular.io/): v8.0 or later
 - node.js: v10.9 or later, < v12
 
+### Installing Prerequisites
+
 If you need to install Angular and other development software, using [Homebrew](https://brew.sh) is easiest. Install Homebrew then run the following commands:
 
 ```
@@ -25,6 +27,8 @@ brew install yarn
 brew install node@10
 brew install angular-cli
 ```
+
+Note: Installing Homebrew and the prerequisites is beyond the scope of this document. For example, using Homebrew on Windows requires that you install the [Windows Linux Subsystem](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 ## Back End Server Requirements
 

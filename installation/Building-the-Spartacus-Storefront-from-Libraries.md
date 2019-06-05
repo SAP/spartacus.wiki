@@ -14,6 +14,10 @@ Your Angular development environment should include the following:
 - node.js: v10 or later, < v12
 - yarn: v1.15 or later
 
+Note: We're moving to Angular 8 for next release (around June 7, 2019). When that happens minimum requirements are:
+- [Angular CLI](https://angular.io/): v8.0 or later
+- node.js: v10.9 or later, < v12
+
 ## Back End Requirements
 
 Spartacus uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator Electronics storefront in particular.

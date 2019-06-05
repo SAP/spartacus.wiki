@@ -31,7 +31,7 @@ brew install angular-cli
 ```
 
 Note: 
-- If you have a later version of node.js installed in addition v10, you can set node.js 10 to be used with the following command:
+- If you have a later version of node.js installed in addition v10, you can set v10 to be used with the following command:
 `brew link --force --overwrite node@10`
 - Installing Homebrew and the prerequisites is beyond the scope of this document. You can also install the prerequisites using their individual installers.
 

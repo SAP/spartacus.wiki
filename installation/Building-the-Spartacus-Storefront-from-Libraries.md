@@ -18,7 +18,7 @@ Note: We're moving to Angular 8 for next release (around June 7, 2019). When tha
 - [Angular CLI](https://angular.io/): v8.0 or later
 - node.js: v10.9 or later, < v12
 
-If you need to install Angular and other development software, using [Brew](https://brew.sh/2019/02/02/homebrew-2.0.0) is easiest. Install Brew then run the following commands:
+If you need to install Angular and other development software, using [Brew](https://brew.sh) is easiest. Install Brew then run the following commands:
 
 ```
 brew install yarn

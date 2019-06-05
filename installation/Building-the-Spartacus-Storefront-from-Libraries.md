@@ -6,7 +6,7 @@ To build the Spartacus project from source, see [[Contributor Setup]].
 
 Before carrying out the procedures below, ensure the following front end and back end requirements are in place.
 
-## Front End Requirements
+## Front-End Development Requirements
 
 Your Angular development environment should include the following:
 
@@ -18,7 +18,15 @@ Note: We're moving to Angular 8 for next release (around June 7, 2019). When tha
 - [Angular CLI](https://angular.io/): v8.0 or later
 - node.js: v10.9 or later, < v12
 
-## Back End Requirements
+If you need to install Angular and other development software, using [Brew](https://brew.sh/2019/02/02/homebrew-2.0.0) is easiest. Install Brew then run the following commands:
+
+```
+brew install yarn
+brew install node@10
+brew install angular-cli
+```
+
+## Back End Server Requirements
 
 Spartacus uses SAP Commerce Cloud for its back end, and makes use of the sample data from the B2C Accelerator Electronics storefront in particular.
 

@@ -73,6 +73,7 @@ Add the Spartacus libraries to your storefront application. You can do so with y
 yarn add @spartacus/core
 yarn add @spartacus/storefront
 yarn add @spartacus/styles
+yarn add @spartacus/assets
 ```
 
 # Importing the Storefront Module into Your Application
@@ -80,13 +81,13 @@ yarn add @spartacus/styles
 1. Open `mystore/src/app/app.module.ts` and add the following line:
 
    ```typescript
-   import { StorefrontModule } from "@spartacus/storefront";
+   import { B2cStorefrontModule } from "@spartacus/storefront";
    ```
 
-2. Add the `StorefrontModule` to the import section of the `NgModule` decorator:
+2. Add the `B2cStorefrontModule` to the import section of the `NgModule` decorator:
 
    ```typescript
-   imports: [BrowserModule, AppRoutingModule, StorefrontModule],
+   imports: [BrowserModule, AppRoutingModule, B2cStorefrontModule],
    ```
 
 Your file should look like this:
@@ -97,11 +98,11 @@ import { NgModule } from "@angular/core";
 
 import { AppRoutingModule } from "./app-routing.module";
 import { AppComponent } from "./app.component";
-import { StorefrontModule } from "@spartacus/storefront";
+import { B2cStorefrontModule } from "@spartacus/storefront";
 
 @NgModule({
   declarations: [AppComponent],
-  imports: [BrowserModule, AppRoutingModule, StorefrontModule],
+  imports: [BrowserModule, AppRoutingModule, B2cStorefrontModule],
   providers: [],
   bootstrap: [AppComponent]
 })
@@ -112,11 +113,11 @@ export class AppModule {}
 
 The Spartacus storefront has default values for all of its configurations. However, you may need to override these values. An example use case would be so that your storefront can communicate with your SAP Commerce back end.
 
-To configure the storefront, use the `withConfig` method on the StorefrontModule. The following is an example that uses the default values for the configs with the Electronics storefront served locally:
+To configure the storefront, use the `withConfig` method on the B2cStorefrontModule. The following is an example that uses the default values for the configs with the Electronics storefront served locally:
 
 ```typescript
   imports: [
-    BrowserModule, StorefrontModule.withConfig({
+    BrowserModule, B2cStorefrontModule.withConfig({
       backend: {
         occ: {
           baseUrl: 'https://localhost:9002',
@@ -139,7 +140,7 @@ You do not have to specify a config if you do not need to override its value. Fo
 ```typescript
 imports: [
   BrowserModule,
-  StorefrontModule.withConfig({
+  B2cStorefrontModule.withConfig({
     backend: {
       occ: {
         baseUrl: "https://my-custom-backend-url:8080"
@@ -151,13 +152,13 @@ imports: [
 
 ## Configuring Translations
 
-Spartacus includes predefined English translations of the texts that are used in components. Pass them into the configuration of the `StorefrontModule`, as shown in the following example:
+Spartacus includes predefined English translations of the texts that are used in components. Pass them into the configuration of the `B2cStorefrontModule`, as shown in the following example:
 
 ```typescript
-import { translations } from '@spartacus/storefront';
+import { translations } from '@spartacus/assets';
 /* ... */
 
-    StorefrontModule.withConfig({
+    B2cStorefrontModule.withConfig({
       /* ... */    ,
       i18n: {
         resources: translations
@@ -184,6 +185,10 @@ This procedure adds the storefront component in the UI.
 # Building and Starting
 
 This section describes how to validate your back end installation, and then start the application with the storefront enabled.
+
+## Setting build target format
+
+In new app generated with `@angular/cli@8` default `target` configuration changed in `tsconfig.json` file from `es5` to `es2015`. Currently spartacus in production build doesn't work correctly with that setting. We recommend to changed `target` back to `es5` for now.
 
 ## Validating the Back end
 

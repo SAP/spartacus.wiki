@@ -301,31 +301,20 @@ If you are using the `electronics` sample store that is included with SAP Commer
 7. Save your changes.
 
 
-
-----
-
-The Spartacus 1.0 Beta Release will be made available the week of June 10, 2019. The 1.0 Beta release will use Angular 8. Untested "incremental" releases of Spartacus libraries are available to use now if you wish.
-
-The following instructions describe the differences in the setup instructions if you want to upgrade to Angular 8 and use the untested use-at-your-own-risk incremental libraries. 
-
-## Front-End Development Requirements
-
-- [Angular CLI](https://angular.io/): **v8.0** or later
-- node.js: **v10.9** or later, < v12
-- yarn: v1.15 or later
-
-
 ----
 ----
 ----
+
 
 ## Instructions for using the Unreleased Spartacus Beta with Angular 8
 
 (last updated June 7, 2019)
 
-This section describes the setup differences we are using for the unreleased 1.0 beta that uses Angular 8. The expected date of 1.0 Beta with Angular 8 is around June 7, 2019).
+The Spartacus 1.0 Beta Release will be made available the week of June 10, 2019. The 1.0 Beta release will use Angular 8. Untested "incremental" releases of Spartacus libraries are available to use now if you wish.
 
-### Minimum requirements
+The following instructions describe the differences in the setup instructions if you want to upgrade to Angular 8 and use the untested use-at-your-own-risk incremental libraries. 
+
+### Minimum requirements for unreleased 1.0 Beta
 
 - [Angular CLI](https://angular.io/): **v8.0** or later
 - node.js: **v10.9** or later, < v12

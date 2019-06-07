@@ -55,9 +55,9 @@ The following procedure describes how to create a new Angular application with t
    ng new mystore --style=scss
    ```
 
-3. When prompted if you would like to add Angular routing, enter `n` for 'no'.
+   When prompted if you would like to add Angular routing, enter `n` for 'no'.
 
-    The `mystore` folder and the new app are created.
+   The `mystore` folder and the new app are created.
 
 4.  Access the newly created `mystore` folder with the following command:
 

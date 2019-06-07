@@ -1,4 +1,4 @@
-The following instructions describe how to build a storefront application using published Spartacus libraries.
+The following instructions describe how to build a storefront application using published Spartacus libraries, which currently use Angular 7. The 1.0 Beta libraries that use Angular 8 are not yet officially released but are available for use, though are untested.
 
 To build the Spartacus project from source, see [[Contributor Setup]].
 
@@ -13,10 +13,6 @@ Your Angular development environment should include the following:
 - [Angular CLI](https://angular.io/): v7.3.7 or later, < v8.0.0
 - node.js: v10 or later, < v12
 - yarn: v1.15 or later
-
-Note: We're moving to Angular 8 for next release (around June 7, 2019). When that happens minimum requirements are:
-- [Angular CLI](https://angular.io/): v8.0 or later
-- node.js: v10.9 or later, < v12
 
 ### Installing the Prerequisite Development Tools
 
@@ -317,13 +313,22 @@ The following instructions describe the differences in the setup instructions if
 - yarn: v1.15 or later
 
 
-
+----
+----
+----
 
 ## Instructions for using the Unreleased Spartacus Beta with Angular 8
 
 (last updated June 7, 2019)
 
-This section describes the setup differences we are using for the unreleased 1.0 beta that uses Angular 8. 
+This section describes the setup differences we are using for the unreleased 1.0 beta that uses Angular 8. The expected date of 1.0 Beta with Angular 8 is around June 7, 2019).
+
+### Minimum requirements
+
+- [Angular CLI](https://angular.io/): **v8.0** or later
+- node.js: **v10.9** or later, < v12
+- yarn: same
+
 
 ### Differences in Dependencies
 

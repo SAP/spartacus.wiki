@@ -301,3 +301,80 @@ If you are using the `electronics` sample store that is included with SAP Commer
 6. In the pop-up search box that appears, search for the desired media file in your system and select it.
 
 7. Save your changes.
+
+
+
+----
+
+The Spartacus 1.0 Beta Release will be made available the week of June 10, 2019. The 1.0 Beta release will use Angular 8. Untested "incremental" releases of Spartacus libraries are available to use now if you wish.
+
+The following instructions describe the differences in the setup instructions if you want to upgrade to Angular 8 and use the untested use-at-your-own-risk incremental libraries. 
+
+## Front-End Development Requirements
+
+- [Angular CLI](https://angular.io/): **v8.0** or later
+- node.js: **v10.9** or later, < v12
+- yarn: v1.15 or later
+
+
+
+
+## Instructions for using the Unreleased Spartacus Beta with Angular 8
+
+(last updated June 7, 2019)
+
+This section describes the setup differences we are using for the unreleased 1.0 beta that uses Angular 8. 
+
+### Differences in Dependencies
+
+The following is the complete list of dependencies we are using for the unrelease 1.0 beta that uses Angular 8. These dependencies are added to `mystore/package.json`.
+
+The dependencies for the Spartacus Core, Styles and Storefront libraries point to the unreleased incremental 1.0 beta release. (The Spartacus Assets library is not yet available as an incremental release.)
+
+```json
+"@angular/pwa": "^0.800.2",
+"@angular/service-worker": "~8.0.0",
+"@ng-bootstrap/ng-bootstrap": "4.1.0",
+"@ng-select/ng-select": "^2.13.2",
+"@ngrx/effects": "~7.4.0",
+"@ngrx/router-store": "~7.4.0",
+"@ngrx/store": "~7.4.0",
+"bootstrap": "^4.2.1",
+"i18next": "^15.0.6",
+"i18next-xhr-backend": "^2.0.1",
+"rxjs": "^6.4.0",
+
+"@spartacus/core": "SAP/cloud-commerce-spartacus-storefront-core-builds",
+"@spartacus/styles": "SAP/cloud-commerce-spartacus-storefront-styles-builds",
+"@spartacus/storefront": "SAP/cloud-commerce-spartacus-storefront-storefront-builds",
+"@spartacus/assets": "~0.1.0-alpha.1"
+```
+
+
+### Import Declarations and Storefront Configuration Settings
+
+In `src/ap/app.module.ts`, use `B2cStorefrontModule` instead of `StorefrontModule`, as shown:
+
+In the imports list at the top:
+
+```typescript
+import { B2cStorefrontModule, defaultCmsContentConfig } from '@spartacus/storefront';
+```
+
+In the `NgModule/imports` section:
+
+```typescript
+  B2cStorefrontModule.withConfig({
+    backend: {
+      ...
+```
+
+### ECMAScript target setting in tsconfig.json
+
+Currently Spartacus requires `es5`  to work properly in production mode. This setting doesn't affect development mode. By default Angular 8 creates apps set to `es2018`.
+
+In `tsconfig.json`, change `es2018` to `es5`:
+
+    "lib": [
+      "es5",
+      ...

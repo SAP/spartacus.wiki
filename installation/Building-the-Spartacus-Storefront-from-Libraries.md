@@ -138,7 +138,8 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
          baseSite: 'electronics'
        },
        i18n: {
-         resources: translations
+         resources: translations,
+         fallbackLang: 'en'
        }
      }),
      ConfigModule.withConfigFactory(defaultCmsContentConfig)
@@ -181,7 +182,8 @@ To use Spartacus, your new Angular app needs to import Spartacus libraries.
              baseSite: 'electronics'
            },
            i18n: {
-             resources: translations
+             resources: translations,
+             fallbackLang: 'en'
            }
          }),
          ConfigModule.withConfigFactory(defaultCmsContentConfig)

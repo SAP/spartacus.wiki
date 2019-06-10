@@ -1,8 +1,6 @@
-The following instructions describe how to build a storefront application from published Spartacus libraries.
+If you're just getting started, see the document [[Building the Spartacus Storefront from Libraries]], which demonstrates step-by-step how to build a Spartacus-based storefront using the Spartacus libraries.
 
-To build the Spartacus project from source, see [[Contributor Setup]].
-
-# Prerequisites
+Spartacus requires a SAP Commerce Cloud backend. See [[Installing SAP Commerce Cloud for use with Spartacus]] for information on setting up a sample backend.
 
 Before carrying out the procedures below, please ensure the following front end and back end requirements are in place.
 

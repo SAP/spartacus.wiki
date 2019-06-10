@@ -366,13 +366,3 @@ In the `NgModule/imports` section:
     backend: {
       ...
 ```
-
-### ECMAScript target setting in tsconfig.json
-
-Currently Spartacus requires `es5`  to work properly in production mode. This setting doesn't affect development mode. By default Angular 8 creates apps set to `es2018`.
-
-In `tsconfig.json`, change `es2018` to `es5`:
-
-    "lib": [
-      "es5",
-      ...

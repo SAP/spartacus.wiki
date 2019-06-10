@@ -186,10 +186,6 @@ This procedure adds the storefront component in the UI.
 
 This section describes how to validate your back end installation, and then start the application with the storefront enabled.
 
-## Setting build target format
-
-In new app generated with `@angular/cli@8` default `target` configuration changed in `tsconfig.json` file from `es5` to `es2015`. Currently spartacus in production build doesn't work correctly with that setting. We recommend to changed `target` back to `es5` for now.
-
 ## Validating the Back end
 
 1. Use a web browser (Chrome is highly recommended) to access the CMS OCC endpoint of your back end.

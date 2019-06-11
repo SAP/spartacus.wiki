@@ -2,7 +2,7 @@
 
 # Spartacus Documentation
 
-Hello! All Spartacus documentation has moved to https://sap.github.io/cloud-commerce-spartacus-storefront-docs/
+Hello! All Spartacus documentation has moved to our [Spartacus Documentation site](https://sap.github.io/cloud-commerce-spartacus-storefront-docs/)
 
 ## Quick Links
 

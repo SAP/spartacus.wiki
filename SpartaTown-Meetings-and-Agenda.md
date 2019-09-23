@@ -2,6 +2,7 @@
 * Thursday, September 26, 2019 
 * 10:00 AM EST
 * https://sap-se.zoom.us/j/292966132
+  (see bottom of this page for more ways to join)
 
 #### Add to your Calendar
 * link to come
@@ -19,7 +20,7 @@
   * Is there a specific issue someone wants to ask for help about that might be of interest to this group?
 * Feedback on our Release Process (Bill)
 
-#### More Ways to Join
+# More Ways to Join
 * **Meeting ID: 292 966 132**  
 * https://sap-se.zoom.us/j/292966132  
 * One tap mobile  

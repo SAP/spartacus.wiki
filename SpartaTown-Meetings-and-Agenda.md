@@ -1,4 +1,4 @@
-## Sparta-Town #1
+## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST
 * https://sap-se.zoom.us/j/292966132

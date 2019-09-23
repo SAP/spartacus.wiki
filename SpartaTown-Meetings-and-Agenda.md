@@ -20,42 +20,40 @@
 * Feedback on our Release Process (Bill)
 
 #### More Ways to Join
-https://sap-se.zoom.us/j/292966132  
-One tap mobile  
-+16699006833,,292966132# US (San Jose)  
-+19292056099,,292966132# US (New York)  
-Or iPhone one-tap   
-        US: +16699006833,,292966132#  or +19292056099,,292966132#   
-        Canada: +16475580588,,292966132#   
-        Germany: +496971049922,,292966132#  or +493030806188,,292966132#  or +493056795800,,292966132#   
-        Poland: +48223073488,,292966132#  or +48223987356,,292966132#   
-Dial by your location  
-        +1 669 900 6833 US (San Jose)  
-        +1 929 205 6099 US (New York)  
-        +1 647 558 0588 Canada  
-        +49 69 7104 9922 Germany  
-        +49 30 3080 6188 Germany  
-        +49 30 5679 5800 Germany  
-        +48 22 307 3488 Poland  
-        +48 22 398 7356 Poland  
-Meeting ID: 292 966 132  
-Find your local number: https://zoom.us/u/aoqhUxsmu  
-Join by SIP  
-292966132@zoomcrc.com  
-Join by H.323  
-162.255.37.11 (US West)  
-162.255.36.11 (US East)  
-221.122.88.195 (China)  
-115.114.131.7 (India)  
-213.19.144.110 (EMEA)  
-103.122.166.55 (Australia)  
-209.9.211.110 (Hong Kong)  
-64.211.144.160 (Brazil)  
-69.174.57.160 (Canada)  
-207.226.132.110 (Japan)  
-Meeting ID: 292 966 132  
-Join by Skype for Business  
-https://sap-se.zoom.us/skype/292966132  
-Join by SVRS or Surface hub  
-292966132@lync.zoom.us  
-
+* **Meeting ID: 292 966 132**  
+* https://sap-se.zoom.us/j/292966132  
+* One tap mobile  
+  +16699006833,,292966132# US (San Jose)  
+  +19292056099,,292966132# US (New York)  
+* Or iPhone one-tap   
+  US: +16699006833,,292966132#  or +19292056099,,292966132#   
+  Canada: +16475580588,,292966132#   
+  Germany: +496971049922,,292966132#  or +493030806188,,292966132#  or +493056795800,,292966132#   
+  Poland: +48223073488,,292966132#  or +48223987356,,292966132#   
+* Dial by your location  
+  +1 669 900 6833 US (San Jose)  
+  +1 929 205 6099 US (New York)  
+  +1 647 558 0588 Canada  
+  +49 69 7104 9922 Germany  
+  +49 30 3080 6188 Germany  
+  +49 30 5679 5800 Germany  
+  +48 22 307 3488 Poland  
+  +48 22 398 7356 Poland  
+* Find your local number: https://zoom.us/u/aoqhUxsmu  
+* Join by SIP  
+  292966132@zoomcrc.com  
+* Join by H.323  
+  162.255.37.11 (US West)  
+  162.255.36.11 (US East)  
+  221.122.88.195 (China)  
+  115.114.131.7 (India)  
+  213.19.144.110 (EMEA)  
+  103.122.166.55 (Australia)  
+  209.9.211.110 (Hong Kong)  
+  64.211.144.160 (Brazil)  
+  69.174.57.160 (Canada)  
+  207.226.132.110 (Japan)  
+* Join by Skype for Business  
+  https://sap-se.zoom.us/skype/292966132  
+* Join by SVRS or Surface hub  
+  292966132@lync.zoom.us  

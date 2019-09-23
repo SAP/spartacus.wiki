@@ -8,7 +8,7 @@
 
 #### Agenda
 * Welcome (Farzin)
-* Introduction to Sparta-Town (Farzin)
+* Introduction to SpartaTown (Farzin)
 * What's Been Released So Far (up to 1.1.x) (Bill)
 * Upcoming Releases (1.2-1.5) (Bill)
 * Roadmap (now until mid-2020) (Bill)
@@ -24,7 +24,7 @@ https://sap-se.zoom.us/j/292966132
 One tap mobile
 +16699006833,,292966132# US (San Jose)
 +19292056099,,292966132# US (New York)
-Or iPhone one-tap :
+Or iPhone one-tap 
         US: +16699006833,,292966132#  or +19292056099,,292966132# 
         Canada: +16475580588,,292966132# 
         Germany: +496971049922,,292966132#  or +493030806188,,292966132#  or +493056795800,,292966132# 

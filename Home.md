@@ -1,6 +1,6 @@
 ![Spartacus JavaScript Storefront](assets/spartacus-blue.png)
 
-# Spartacus Documentation
+# SAP Commerce Project "Spartacus" Documentation
 
 Hello! All Spartacus documentation has moved to our dedicated [Spartacus Documentation](https://sap.github.io/cloud-commerce-spartacus-storefront-docs/) site.
 

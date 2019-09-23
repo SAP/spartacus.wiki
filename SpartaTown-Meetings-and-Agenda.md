@@ -1,7 +1,7 @@
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST
-* https://sap-se.zoom.us/j/292966132
+* https://sap-se.zoom.us/j/292966132 . 
   (see bottom of this page for more ways to join)
 
 #### Add to your Calendar
@@ -14,7 +14,7 @@
 * Upcoming Releases (1.2-1.5) (Bill)
 * Roadmap (now until mid-2020) (Bill)
 * Open Mic (questions and feedback from audience)
-  * What are your pain points?
+  * What are the pain points when using Spartacus?
   * Is anyone going to prod soon?
   * What are your plans for next year? vis-a-vis what do you need from Spartacus?
   * Is there a specific issue someone wants to ask for help about that might be of interest to this group?
@@ -23,15 +23,15 @@
 # More Ways to Join
 * **Meeting ID: 292 966 132**  
 * https://sap-se.zoom.us/j/292966132  
-* One tap mobile  
+* One tap mobile:  
   +16699006833,,292966132# US (San Jose)  
   +19292056099,,292966132# US (New York)  
-* Or iPhone one-tap   
+* iPhone one-tap:   
   US: +16699006833,,292966132#  or +19292056099,,292966132#   
   Canada: +16475580588,,292966132#   
   Germany: +496971049922,,292966132#  or +493030806188,,292966132#  or +493056795800,,292966132#   
   Poland: +48223073488,,292966132#  or +48223987356,,292966132#   
-* Dial by your location  
+* Dial by your location:  
   +1 669 900 6833 US (San Jose)  
   +1 929 205 6099 US (New York)  
   +1 647 558 0588 Canada  
@@ -41,9 +41,8 @@
   +48 22 307 3488 Poland  
   +48 22 398 7356 Poland  
 * Find your local number: https://zoom.us/u/aoqhUxsmu  
-* Join by SIP  
-  292966132@zoomcrc.com  
-* Join by H.323  
+* Join by SIP: 292966132@zoomcrc.com  
+* Join by H.323:  
   162.255.37.11 (US West)  
   162.255.36.11 (US East)  
   221.122.88.195 (China)  

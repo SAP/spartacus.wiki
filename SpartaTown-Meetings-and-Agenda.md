@@ -3,7 +3,7 @@
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST
-* https://sap-se.zoom.us/j/292966132 . 
+* https://sap-se.zoom.us/j/292966132  
   (see bottom of this page for more ways to join)
 
 #### Add to your Calendar

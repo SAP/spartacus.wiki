@@ -16,6 +16,7 @@
   * What are your pain points?
   * Is anyone going to prod soon?
   * What are your plans for next year? vis-a-vis what do you need from Spartacus?
+  * Is there a specific issue someone wants to ask for help about that might be of interest to this group?
 * Feedback on our Release Process (Bill)
 
 #### More Ways to Join

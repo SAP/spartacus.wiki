@@ -1,3 +1,5 @@
+![Spartacus JavaScript Storefront](assets/spartacus-blue.png)
+
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST

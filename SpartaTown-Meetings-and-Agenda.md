@@ -1,5 +1,7 @@
 ![Spartacus JavaScript Storefront](assets/spartacus-blue.png)
 
+Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twitter](https://twitter.com/SpartacusSF).
+
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST

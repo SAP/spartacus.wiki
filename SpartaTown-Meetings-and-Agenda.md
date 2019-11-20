@@ -2,6 +2,19 @@
 
 Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twitter](https://twitter.com/SpartacusSF).
 
+## SpartaTown #2, 2019 November
+* Thursday, November 28, 2019 
+* 10:00 AM EST
+* https://sap-se.zoom.us/meeting/register/tZYtdu-trTotGTuN-oxjTwN4DdOKoGQvAw?_ga=2.59041069.1428067134.1574203862-1535131650.1549901596
+
+#### Agenda
+* Welcome (Farzin)
+* What has been released up to 1,3 (Bill)
+* Technical deep dive into SSR implementation in Spartacus (Stan)
+* Partner presents, B2B Spartacus Implementation (Singh)
+
+
+
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST

@@ -2,6 +2,16 @@
 
 Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twitter](https://twitter.com/SpartacusSF).
 
+## SpartaTown #3, 2020 February
+* Thursday, February 6, 2020 
+* 10:00 AM EST
+* 
+
+#### Agenda
+* What has been released up to 1,4 (Bill)
+* Technical deep dive into Deferred Loading (Tobias)
+* Continuous testing in Spartacus (Gil)
+
 ## SpartaTown #2, 2019 November
 * Thursday, November 28, 2019 
 * 10:00 AM EST

@@ -5,7 +5,7 @@ Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twit
 ## SpartaTown #3, 2020 February
 * Thursday, February 6, 2020 
 * 10:00 AM EST
-* 
+* https://sap-se.zoom.us/webinar/register/1015795755664/WN_flMqd-xOTHOLipjhISWCsw
 
 #### Agenda
 * What has been released up to 1,4 (Bill)

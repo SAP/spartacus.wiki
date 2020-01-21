@@ -10,7 +10,10 @@ Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twit
 #### Agenda
 * What has been released up to 1,4 (Bill)
 * Technical deep dive into Deferred Loading (Tobias)
+Deferred loading is a technique that is used to postpone the rendering of CMS components whenever they’re not in the viewport. Above-the-fold loading is solved with this technique as well.  Tobias will walk you through the concepts and implementation details and is eager to get your feedback.
 * Continuous testing in Spartacus (Gil)
+Gil will present how the Spartacus team uses Cypress to test the Spartacus on a continuous basis. This is a deep dive session to demonstrate some examples of Cypress e2e tests, how and when they run and how they spot the bugs.
+ 
 
 ## SpartaTown #2, 2019 November
 * Thursday, November 28, 2019 

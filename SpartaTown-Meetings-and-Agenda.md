@@ -1,6 +1,7 @@
 ![Spartacus JavaScript Storefront](assets/spartacus-blue.png)
 
 Follow us on [facebook](https://www.facebook.com/SpartacusStorefront/) and [twitter](https://twitter.com/SpartacusSF).
+Subscribe to our [YouTube Channel](https://www.youtube.com/channel/UCU5tdPG8xICkKfQFedSxpOA) to receive the recordings.
 
 ## SpartaTown #3, 2020 February
 * Thursday, February 6, 2020 
@@ -18,7 +19,7 @@ Gil will present how the Spartacus team uses Cypress to test the Spartacus on a 
 ## SpartaTown #2, 2019 November
 * Thursday, November 28, 2019 
 * 10:00 AM EST
-* https://sap-se.zoom.us/meeting/register/tZYtdu-trTotGTuN-oxjTwN4DdOKoGQvAw?_ga=2.59041069.1428067134.1574203862-1535131650.1549901596
+
 
 #### Agenda
 * Welcome (Farzin)
@@ -31,8 +32,7 @@ Gil will present how the Spartacus team uses Cypress to test the Spartacus on a 
 ## SpartaTown #1
 * Thursday, September 26, 2019 
 * 10:00 AM EST
-* https://sap-se.zoom.us/j/292966132  
-  (see bottom of this page for more ways to join)
+
 
 #### Add to your Calendar
 * link to come
